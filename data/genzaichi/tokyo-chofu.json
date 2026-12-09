@@ -1,0 +1,60 @@
+{
+  "id": "tokyo-chofu",
+  "generated_at": "2026-07-11",
+  "guideline_version": "v1.2",
+  "themes": {
+    "hoiku": {
+      "kotae": {
+        "status": "ichibu",
+        "text": "看護師配置などの公式な体制は確認できませんが、公立保育園での受入れ実績があります"
+      },
+      "wakatta": [
+        { "text": "医療的ケア児の受入れ体制（看護師配置・専用枠・ガイドライン）の公式な明記は確認できませんでした", "source_ref": "l1:hoiku_ukeire" },
+        { "text": "認可保育園には障害児枠の募集があります", "source_ref": "l1:hoiku_ukeire" },
+        { "text": "公立保育園での医療的ケア児の保育実施が行われたことが議会で確認されました（令和元年度実績）", "source_ref": "l3:2020-09-23|令和2年第3回定例会 本会議（令和元年度決算認定討論）" }
+      ]
+    },
+    "gakko": {
+      "kotae": {
+        "status": "fumei",
+        "text": "この街の記録からは、まだはっきり分かりません"
+      },
+      "wakatta": []
+    },
+    "respite": {
+      "kotae": {
+        "status": "fumei",
+        "text": "この街の記録からは、まだはっきり分かりません"
+      },
+      "wakatta": []
+    },
+    "saigai": {
+      "kotae": {
+        "status": "ichibu",
+        "text": "非常用電源の給付は確認できませんが、吸引器などの日常生活用具は助成があります"
+      },
+      "wakatta": [
+        { "text": "調布市独自の非常用電源・発電機・蓄電池の給付や補助は確認できませんでした", "source_ref": "l1:hijo_dengen" },
+        { "text": "たん吸引器は基準額56,400円、吸入・吸引一体型は86,900円で助成されます", "source_ref": "l1:kyuin_ki" },
+        { "text": "パルスオキシメーターは基準額4万円、人工呼吸器を常時必要とする方は157,500円です", "source_ref": "l1:pulse_oximeter" }
+      ]
+    },
+    "soudan": {
+      "kotae": {
+        "status": "aru",
+        "text": "障害福祉課相談係に、医療的ケア体制支援の看護職相談員がいます"
+      },
+      "wakatta": [
+        { "text": "「障害児(者)医療的ケア体制支援事業」として看護職の相談員を配置しています", "source_ref": "l1:coordinator" },
+        { "text": "医療と福祉をつなぐコーディネートを行い、窓口は障害福祉課相談係です", "source_ref": "l1:coordinator" }
+      ]
+    },
+    "ikou": {
+      "kotae": {
+        "status": "fumei",
+        "text": "この街の記録からは、まだはっきり分かりません"
+      },
+      "wakatta": []
+    }
+  }
+}

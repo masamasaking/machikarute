@@ -1,0 +1,141 @@
+{
+  "id": "tokyo-fuchu",
+  "name": "府中市",
+  "pref": "東京都",
+  "collected_at": "2026-07-11",
+  "items": {
+    "kodomo_iryo": {
+      "status": "found",
+      "summary": "通院・入院とも18歳の年度末まで医療費を助成。市ページに所得制限の記載はなく、高額療養費・入院時食事代を除き自己負担分が助成されます。",
+      "details": {
+        "tsuin_made": "18歳年度末",
+        "nyuin_made": "18歳年度末",
+        "shotoku_seigen": false,
+        "shotoku_seigen_kisai_nashi": true,
+        "jiko_futan": "なし（高額療養費・入院時食事療養標準負担額は助成対象外）"
+      },
+      "source": {
+        "url": "https://www.city.fuchu.tokyo.jp/kosodate/shussan/teate_josei/kodomoiryoshokisettei.html",
+        "quote": "乳幼児（0歳から6歳に達した最初の3月31日まで）、児童（乳幼児を除く15歳に達した最初の3月31日まで）及び高校生相当年齢(15歳に達した最初の4月1日から18歳に達した最初の3月31日まで)",
+        "page_title": "子ども医療費助成"
+      },
+      "note": "自己負担については同ページの「高額療養費及び入院時の食事療養標準負担額を除き」（助成範囲の記述）に基づく。所得制限は市ページに記載なし（記載なし由来のfalse）。",
+      "confidence": "high"
+    },
+    "judo_iryo": {
+      "status": "found",
+      "summary": "東京都のマル障（身障1・2級等が対象、所得制限あり）に加え、都の所得制限を超えた人向けに府中市独自の医療費助成があります。",
+      "details": {
+        "taisho": "身体障害者手帳1級・2級（内部障害は3級まで）、愛の手帳1度・2度、精神障害者保健福祉手帳1級",
+        "shotoku_seigen": true,
+        "jiko_futan": "住民税の課税状況により負担割合が変わる（市ページに具体割合の記載なし）",
+        "shi_dokuji_uwanose": "府中市心身障害者医療費助成：都の所得制限額を超過し市の所得制限額以内の方が対象（https://www.city.fuchu.tokyo.jp/kenko/shogai/shogainoaru/si_sinsinsyougai.html）"
+      },
+      "source": {
+        "url": "https://www.city.fuchu.tokyo.jp/kenko/shogai/shogainoaru/shinshinshogai.html",
+        "quote": "身体障害者手帳1級・2級（内部障害の場合は3級まで）、愛の手帳1度・2度、または精神障害者保健福祉手帳1級の方",
+        "page_title": "東京都心身障害者医療費助成"
+      },
+      "note": "市独自上乗せの根拠引用：「身体障害者手帳1級・2級（内部障害の場合は3級まで）、または愛の手帳1度・2度の方で、各種健康保険に加入し、所得が東京都心身障害者医療費助成制度の所得制限額を超過しており、府中市の定める所得制限額以内の方」（府中市心身障害者医療費助成ページ）",
+      "confidence": "high"
+    },
+    "kyuin_ki": {
+      "status": "found",
+      "summary": "電気式たん吸引器は基準額56,400円、ネブライザー（吸入器）は36,000円。原則1割の自己負担（非課税世帯等は負担なし）。",
+      "details": {
+        "kijun_gaku": 56400,
+        "kijun_gaku_kubun": {
+          "電気式たん吸引器": 56400,
+          "ネブライザー（吸入器）": 36000
+        },
+        "taisho": "呼吸器機能障害1〜3級の身体障害者、難病患者等で医師により給付が必要と認められた方"
+      },
+      "source": {
+        "url": "https://www.city.fuchu.tokyo.jp/kenko/shogai/shogainoarukata/nisseigu.files/guidebook.pdf",
+        "quote": "電気式たん吸引器 56,400 円 身体（呼吸器１～３）難病患者 医師により給付が必要と認められた方 口腔・鼻腔・気管内の痰等を吸引する機能を持つもので、医師の指導により安全が確保できるもの／ネブラーザー（吸入器） 36,000 円",
+        "page_title": "障害者等日常生活用具費等給付事業ガイドブック（令和8年4月1日）"
+      },
+      "confidence": "high"
+    },
+    "pulse_oximeter": {
+      "status": "found",
+      "summary": "パルスオキシメーターは基準額40,000円。医師が常時モニタ測定の必要性を認めた場合は157,500円。",
+      "details": {
+        "kijun_gaku": 40000,
+        "kijun_gaku_kubun": {
+          "通常（医師により給付が必要と認められた方）": 40000,
+          "常時モニタ測定が必要と認められた方": 157500
+        },
+        "taisho": "肢体1・2級（ALS等）、呼吸器機能障害1〜4級、難病患者等で医師により給付が必要と認められた方"
+      },
+      "source": {
+        "url": "https://www.city.fuchu.tokyo.jp/kenko/shogai/shogainoarukata/nisseigu.files/guidebook.pdf",
+        "quote": "パルスオキシメーター(動脈血中酸素飽和濃度測定器） 40,000 円 …医師により給付が必要と認められた方… ／ 157,500 円 …ALS 等により医師が常時のモニタ測定の必要性を認めた方 医師により常時のモニタ測定が必要と認められた方 動脈血中の酸素飽和濃度を常時測定できるものであって、対象者又はその家族が容易に使用できるもの",
+        "page_title": "障害者等日常生活用具費等給付事業ガイドブック（令和8年4月1日）"
+      },
+      "confidence": "high"
+    },
+    "hijo_dengen": {
+      "status": "unconfirmed",
+      "summary": "府中市独自の非常用電源・発電機・蓄電池の給付/補助は確認できませんでした。",
+      "details": {
+        "kijun_gaku": null,
+        "seido_mei": null
+      },
+      "source": null,
+      "note": "日常生活用具費等給付事業ガイドブック（令和8年4月1日版、guidebook.pdf全文検索）に非常用電源・蓄電池・発電機の品目なし。市サイト検索でも該当制度ページなし。東京都には在宅人工呼吸器使用難病患者非常用電源設備整備事業（都事業）があるが、市の医療的ケア児向け給付としては未確認。",
+      "confidence": "low"
+    },
+    "dokuji_teate": {
+      "status": "found",
+      "summary": "心身障害者（児）福祉手当（都・市）があり、重い区分は月額15,500円、軽い区分は月額7,500円（所得制限あり）。",
+      "details": {
+        "seido_mei": "心身障害者（児）福祉手当（都）（市）",
+        "getsu_gaku": 15500,
+        "getsu_gaku_kubun": {
+          "身障1・2級、愛の手帳1〜3度、脳性麻痺・進行性筋萎縮症": 15500,
+          "身障3・4級、愛の手帳4度": 7500
+        },
+        "taisho": "（1）身体障害者手帳1級・2級、愛の手帳1度から3度、脳性麻痺および進行性筋萎縮症の方（2）身体障害者手帳3級・4級、愛の手帳4度の方。所得制限あり",
+        "shotoku_seigen": true
+      },
+      "source": {
+        "url": "https://www.city.fuchu.tokyo.jp/kenko/shogai/teate/shinshin.html",
+        "quote": "（1）は手当月額15,500円、（2）は手当月額7,500円を2月・5月・8月・11月にそれぞれ前月までの3か月分",
+        "page_title": "心身障害者（児）福祉手当（都）（市）"
+      },
+      "note": "所得制限の根拠引用：「20歳以上は本人、20歳未満は本人と保護者の所得が一定額を超える方、施設に入所している方、65歳以上で手帳を取得した方は対象となりません。」",
+      "confidence": "high"
+    },
+    "hoiku_ukeire": {
+      "status": "found",
+      "summary": "認可保育所で医療的ケア児を受け入れており、公立全園と私立4園が実施。経管栄養・吸引・導尿・酸素療法の管理などに対応、事前相談制です。",
+      "details": {
+        "taisei": "受入れガイドライン（「医療的ケア児の保育所等受入れガイドライン」令和6年8月）に基づき認可保育所で受入れ。対応可能な医療的ケアは経管栄養、吸引、導尿、酸素療法の管理、吸入、インスリン注射、人工肛門。実施可能園は公立保育所全園と私立保育園4園（わらしこ保育園、わらしこ第2保育園、キッズルームこっこ保育園、めぐみ第二保育園）。入所申込み前に事前相談（予約制）が必要",
+        "madoguchi": "子ども家庭部保育支援課入所認定係（電話042-335-4172）"
+      },
+      "source": {
+        "url": "https://www.city.fuchu.tokyo.jp/kosodate/shussan/hoikujo/ikea.html",
+        "quote": "経管栄養、吸引、導尿、酸素療法の管理、吸入、インスリン注射、人工肛門",
+        "page_title": "令和8年度認可保育所における医療的ケア児の受入れについて"
+      },
+      "note": "出典は年度ページ（令和8年度）。恒常文書としてガイドラインPDFあり：https://www.city.fuchu.tokyo.jp/kosodate/shussan/hoikujo/ikea.files/ikea-guideline0608.pdf",
+      "confidence": "high"
+    },
+    "coordinator": {
+      "status": "found",
+      "summary": "市が医療的ケア児等コーディネーターを配置しており、NPO法人メロディ内の窓口で相談できます。",
+      "details": {
+        "madoguchi": "府中市医療的ケア児コーディネーター（NPO法人メロディ デイケアステーションカルテット内、府中市若松町4-6-1 アリエス若松町ビル2階）",
+        "renraku": "042-307-8983"
+      },
+      "source": {
+        "url": "https://www.city.fuchu.tokyo.jp/kenko/shogai/arukata/IkeaCD.html",
+        "quote": "〒183－0005　東京都府中市若松町4－6－1アリエス若松町ビル2階　NPO法人メロディ　デイケアステーションカルテット内",
+        "page_title": "医療的ケア児等コーディネーターを配置しました"
+      },
+      "note": "役割の根拠引用：「医療的ケア児・者が必要とする保健、医療、福祉、教育等の他分野にまたがる支援の利用調整を行う」",
+      "confidence": "high"
+    }
+  }
+}

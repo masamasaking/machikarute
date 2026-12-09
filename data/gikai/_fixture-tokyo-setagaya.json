@@ -1,0 +1,36 @@
+{
+  "id": "tokyo-setagaya",
+  "name": "世田谷区",
+  "pref": "東京都",
+  "collected_at": "2026-07-11",
+  "status": "found",
+  "kensaku_system": "https://www.gikai.city.setagaya.tokyo.jp/",
+  "period": "2023-2026",
+  "themes": ["保育の付き添い", "非常用電源", "レスパイト"],
+  "topics": [
+    {
+      "date": "2025-09-17",
+      "kaigi": "令和7年第3回定例会 一般質問",
+      "gist": "医療的ケア児の保育園入園時の付き添い負担について議員が質問し、区は看護師配置校を拡大する方針を答弁した。",
+      "quote": "看護師配置を段階的に拡充してまいります。",
+      "speaker_role": "行政答弁",
+      "source_url": "https://www.gikai.city.setagaya.tokyo.jp/record/2025-09-17.html"
+    },
+    {
+      "date": "2024-12-04",
+      "kaigi": "令和6年第4回定例会 福祉保健常任委員会",
+      "gist": "在宅人工呼吸器利用児のいる家庭への非常用電源補助について、対象拡大を求める陳情が審査された。",
+      "quote": "停電時の生命維持リスクは看過できない。",
+      "speaker_role": "陳情",
+      "source_url": "https://www.gikai.city.setagaya.tokyo.jp/record/2024-12-04.html"
+    },
+    {
+      "date": "2024-03-11",
+      "kaigi": "令和6年第1回定例会 予算特別委員会",
+      "gist": "短期入所（レスパイト）の受け入れ枠不足について議員が指摘し、区は事業所への委託拡大を検討すると答弁した。",
+      "speaker_role": "議員",
+      "source_url": "https://www.gikai.city.setagaya.tokyo.jp/record/2024-03-11.html"
+    }
+  ],
+  "soukatsu": "世田谷区議会では、保育の付き添い負担・非常用電源補助・レスパイト枠不足の3点が繰り返し取り上げられている。区は看護師配置拡大や委託拡大の方向性を答弁しているが、実施時期は明言されていない。"
+}

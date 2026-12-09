@@ -1,0 +1,132 @@
+{
+  "id": "niigata-niigata",
+  "name": "新潟市",
+  "pref": "新潟県",
+  "collected_at": "2026-07-11",
+  "items": {
+    "kodomo_iryo": {
+      "status": "found",
+      "summary": "通院・入院とも高校3年生（18歳年度末）まで助成。所得制限なし（平成23年9月廃止）。通院1日530円（月4回まで、5回目以降0円）・入院1日1,200円の一部負担あり。",
+      "details": {
+        "tsuin_made": "18歳年度末（高校3年生まで）",
+        "nyuin_made": "18歳年度末（高校3年生まで）",
+        "shotoku_seigen": false,
+        "jiko_futan": "外来：医療機関ごと1日530円（同月5回目以降0円）、入院：医療機関ごと1日1,200円"
+      },
+      "source": {
+        "url": "https://www.city.niigata.lg.jp/kosodate/ninshin/shien/kenko_iryo/kodomoiryo/kodomoiryou.html",
+        "quote": "0歳から高校3年生の医療費の助成を行っています。／外来受診（医科・歯科別）医療機関ごと1日530円 同じ月に5回目以降は0円／入院（医科・歯科別）医療機関ごと1日1,200円",
+        "page_title": "こども医療費助成 - 新潟市"
+      },
+      "confidence": "high",
+      "note": "所得制限なしの根拠は市コールセンター公式FAQ（https://www.4894.call.city.niigata.jp/Faq/A0225220）「なし（平成２３年９月１日から，一歳以上にあった所得制限を廃止しました。）」。札幌・静岡等と異なり1日単位の一部負担金がある。"
+    },
+    "judo_iryo": {
+      "status": "found",
+      "summary": "身障1〜3級・療育A・精神1級が対象（マル障）。所得制限あり。通院1日530円（月4回まで）・入院1日1,200円・薬局0円・訪問看護1日250円。",
+      "details": {
+        "taisho": "身体障がい者手帳1〜3級、療育手帳A、精神障がい者保健福祉手帳1級",
+        "shotoku_seigen": true,
+        "jiko_futan": "通院：月4回まで1日530円（5回目以降0円）、入院：1日1,200円、薬局：0円、訪問看護：1日250円、治療用装具：0円"
+      },
+      "source": {
+        "url": "https://www.city.niigata.lg.jp/iryo/shofuku/iryou/mrs1.html",
+        "quote": "身体障がい者手帳1～3級、療育手帳A、精神障がい者保健福祉手帳1級の方／※所得制限があります。／通院：月4回まで1日530円（5回目以降0円）、入院：1日1,200円",
+        "page_title": "重度障がい者医療費助成（マル障） - 新潟市"
+      },
+      "confidence": "high",
+      "note": "新潟県の重度心身障害者医療費助成（県障）を基にした制度。身障3級まで対象で、内部障害限定なし（札幌・仙台より対象が広い）。"
+    },
+    "kyuin_ki": {
+      "status": "found",
+      "summary": "電気式たん吸引器は基準額56,400円で給付対象（耐用年数5年）。",
+      "details": {
+        "kijun_gaku": 56400,
+        "taisho": "呼吸器機能障がい3級以上または同程度の身体障がい児者であって、必要と認められる方（難病患者等も対象）"
+      },
+      "source": {
+        "url": "https://www.city.niigata.lg.jp/iryo/shofuku/yoshikisyu/sasshi/fukushi.files/2023fukusinosioriall.pdf",
+        "quote": "電気式たん吸引器　56,400　５年　呼吸器機能障がい 3 級以上または同程度の身体障がい児者であって、必要と認められる方",
+        "page_title": "福祉のしおり（新潟市・2023年版）"
+      },
+      "confidence": "medium",
+      "note": "出典は2023年版福祉のしおり（恒常文書）。最新年度の基準額は要確認。利用者負担は原則基準額内の1割（非課税世帯0円）。"
+    },
+    "pulse_oximeter": {
+      "status": "found",
+      "summary": "パルスオキシメーター（動脈血中酸素飽和度測定器）は基準額42,410円で給付対象（耐用年数5年）。",
+      "details": {
+        "kijun_gaku": 42410,
+        "taisho": "呼吸器機能障がい3級以上で、在宅酸素療法を必要とする方、または人工呼吸器を装着している方（新規のみ・診断書必要）"
+      },
+      "source": {
+        "url": "https://www.city.niigata.lg.jp/iryo/shofuku/yoshikisyu/sasshi/fukushi.files/2023fukusinosioriall.pdf",
+        "quote": "パルスオキシメーター（動脈血中酸素飽和度測定器）　42,410　５年　呼吸器機能障がい 3 級以上で、在宅酸素療法を必要とする方、または人工呼吸器を装着している方　新規のみ　診断書",
+        "page_title": "福祉のしおり（新潟市・2023年版）"
+      },
+      "confidence": "medium",
+      "note": "出典は2023年版福祉のしおり。常時モニタリング向け高額区分の設定は確認できず（札幌・仙台・静岡にはあり）。"
+    },
+    "hijo_dengen": {
+      "status": "found",
+      "summary": "日常生活用具の給付品目に「人工呼吸器用非常用電源」があり、基準額内の1割負担（非課税世帯0円）で給付を受けられる。基準額の金額は公式ページに記載なし。",
+      "details": {
+        "kijun_gaku": null,
+        "seido_mei": "日常生活用具の支給制度（品目：人工呼吸器用非常用電源）"
+      },
+      "source": {
+        "url": "https://www.city.niigata.lg.jp/iryo/shofuku/seikatsu/nitijo/nitijyou.html",
+        "quote": "給付対象となる日常生活用具（その他）ネブライザー 電気式たん吸引器 情報通信支援用具 透析液加湿器 酸素ボンベ運搬車 火災警報器 自動消火器 携帯用会話補助装置 パルスオキシメーター 人工喉頭 人工呼吸器用非常用電源／原則、用具の基準額内で価格の1割が利用者負担となります",
+        "page_title": "日常生活用具の支給制度 - 新潟市"
+      },
+      "confidence": "medium",
+      "note": "札幌・仙台のような独立補助事業ではなく日常生活用具の1品目として給付。基準額の具体額は公式Web・2023年版しおりで確認できず（しおり作成後に追加された品目とみられる）。要問い合わせ：各区役所健康福祉課。"
+    },
+    "dokuji_teate": {
+      "status": "found",
+      "summary": "市独自の「新潟市重度心身障がい者福祉手当」（月額2,000円）あり。ただし非課税世帯限定で、障がい年金や国の障がい児福祉手当の受給者は対象外。",
+      "details": {
+        "seido_mei": "新潟市重度心身障がい者福祉手当",
+        "getsu_gaku": 2000,
+        "taisho": "身体障がい者手帳1級・2級の方、療育手帳「A」の方（非課税世帯。障がい年金等・特別障がい者手当・障がい児福祉手当の受給者、施設入所者は対象外）"
+      },
+      "source": {
+        "url": "https://www.city.niigata.lg.jp/iryo/shofuku/teate/teate/jyuudo.html",
+        "quote": "月額2,000円／身体障がい者手帳1級、2級の方／療育手帳「A」の方／所得制限があります。（非課税世帯が対象です。）／特別障がい者手当、障がい児福祉手当を受給している方は受給できません",
+        "page_title": "新潟市重度心身障がい者福祉手当について"
+      },
+      "confidence": "high",
+      "note": "国の障がい児福祉手当を受給する医療的ケア児は対象外となるため、実際に受給できる家庭は限定的。ほかに市独自の「新潟市在宅重度重複障がい者介護見舞金」もあり。"
+    },
+    "hoiku_ukeire": {
+      "status": "unconfirmed",
+      "summary": "医療的ケア児の保育所受け入れ体制（専用事業・看護師配置・ガイドライン）を明記した市公式ページは確認できなかった。入園手続きは幼保運営課への問い合わせ案内のみ。",
+      "details": {
+        "taisei": "確認できず。認可保育施設の入園案内（令和8年4月）には医療的ケア児に関する記載なし。",
+        "madoguchi": "新潟市こども未来部幼保運営課（電話025-223-7372）"
+      },
+      "source": {
+        "url": "https://www.city.niigata.lg.jp/kosodate/ninshin/life_stage/azuketai/ninnkahoikushisetsu/R0804nyuen.html",
+        "quote": "（医療的ケア児の受け入れに関する記載なし）",
+        "page_title": "令和8年4月 認可保育施設への新年度入園について - 新潟市"
+      },
+      "confidence": "low",
+      "note": "市立保育園配置計画では医療的ケア児受け入れ人材の確保・育成が方針として言及されているが、家庭が利用できる具体的制度のページは見つけられず。"
+    },
+    "coordinator": {
+      "status": "found",
+      "summary": "市内全ての障がい者基幹相談支援センターに障がい児支援コーディネーターを配置。医療的ケア児専用の窓口名は確認できず。",
+      "details": {
+        "madoguchi": "新潟市障がい者基幹相談支援センター（東・秋葉・西・中央など市内各センター）",
+        "renraku": "発達障がい専門相談は新潟市発達障がい支援センター「JOIN」電話025-234-5340"
+      },
+      "source": {
+        "url": "https://www.city.niigata.lg.jp/kosodate/ninshin/shien/syogai/sodan/4.html",
+        "quote": "また、全てのセンターに障がい児支援コーディネーターを配置しています。",
+        "page_title": "各種相談 - 新潟市"
+      },
+      "confidence": "medium",
+      "note": "「医療的ケア児等コーディネーター」という名称での市の配置ページは確認できず。障がい児支援コーディネーター（基幹相談支援センター）が実質の窓口。"
+    }
+  }
+}

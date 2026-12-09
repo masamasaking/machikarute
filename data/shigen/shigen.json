@@ -1,0 +1,383 @@
+{
+  "collected_at": "2026-07-12",
+  "sources": [
+    {
+      "name": "WAM NET 障害福祉サービス等情報公表システム オープンデータ（児童発達支援／放課後等デイサービス／短期入所）",
+      "url": "https://www.wam.go.jp/content/wamnet/pcpub/top/sfkopendata/",
+      "data_date": "2026年3月末時点",
+      "detail": {
+        "jihatsu(児童発達支援)": "https://www.wam.go.jp/content/files/pcpub/top/sfkopendata/202603/sfkopendata_202603_63.zip",
+        "houday(放課後等デイサービス)": "https://www.wam.go.jp/content/files/pcpub/top/sfkopendata/202603/sfkopendata_202603_65.zip",
+        "tanki_nyusho(短期入所)": "https://www.wam.go.jp/content/files/pcpub/top/sfkopendata/202603/sfkopendata_202603_24.zip"
+      }
+    },
+    {
+      "name": "厚生労働省 介護サービス情報公表システム オープンデータ（訪問看護）",
+      "url": "https://www.mhlw.go.jp/stf/kaigo-kouhyou_opendata.html",
+      "data_date": "2025年12月末時点（出力日2026年1月14日）",
+      "detail": {
+        "homon_kango(訪問看護)": "https://www.mhlw.go.jp/content/12300000/jigyosho_130.csv"
+      }
+    }
+  ],
+  "municipalities": {
+    "aichi-nagoya": {
+      "jihatsu": 518,
+      "houday": 582,
+      "tanki_nyusho": 201,
+      "homon_kango": 623,
+      "iryou_taio_flag": null
+    },
+    "chiba-chiba": {
+      "jihatsu": 175,
+      "houday": 198,
+      "tanki_nyusho": 70,
+      "homon_kango": 125,
+      "iryou_taio_flag": null
+    },
+    "fukuoka-fukuoka": {
+      "jihatsu": 56,
+      "houday": 351,
+      "tanki_nyusho": 140,
+      "homon_kango": 366,
+      "iryou_taio_flag": null
+    },
+    "fukuoka-kitakyushu": {
+      "jihatsu": 180,
+      "houday": 259,
+      "tanki_nyusho": 70,
+      "homon_kango": 207,
+      "iryou_taio_flag": null
+    },
+    "hiroshima-hiroshima": {
+      "jihatsu": 122,
+      "houday": 287,
+      "tanki_nyusho": 89,
+      "homon_kango": 217,
+      "iryou_taio_flag": null
+    },
+    "hokkaido-sapporo": {
+      "jihatsu": 681,
+      "houday": 739,
+      "tanki_nyusho": 164,
+      "homon_kango": 278,
+      "iryou_taio_flag": null
+    },
+    "hyogo-kobe": {
+      "jihatsu": 238,
+      "houday": 390,
+      "tanki_nyusho": 74,
+      "homon_kango": 248,
+      "iryou_taio_flag": null
+    },
+    "kanagawa-kawasaki": {
+      "jihatsu": 198,
+      "houday": 219,
+      "tanki_nyusho": 29,
+      "homon_kango": 153,
+      "iryou_taio_flag": null
+    },
+    "kanagawa-sagamihara": {
+      "jihatsu": 116,
+      "houday": 159,
+      "tanki_nyusho": 64,
+      "homon_kango": 117,
+      "iryou_taio_flag": null
+    },
+    "kanagawa-yokohama": {
+      "jihatsu": 324,
+      "houday": 551,
+      "tanki_nyusho": 84,
+      "homon_kango": 513,
+      "iryou_taio_flag": null
+    },
+    "kumamoto-kumamoto": {
+      "jihatsu": 104,
+      "houday": 206,
+      "tanki_nyusho": 39,
+      "homon_kango": 200,
+      "iryou_taio_flag": null
+    },
+    "kyoto-kyoto": {
+      "jihatsu": 91,
+      "houday": 204,
+      "tanki_nyusho": 69,
+      "homon_kango": 274,
+      "iryou_taio_flag": null
+    },
+    "miyagi-sendai": {
+      "jihatsu": 108,
+      "houday": 223,
+      "tanki_nyusho": 86,
+      "homon_kango": 122,
+      "iryou_taio_flag": null
+    },
+    "niigata-niigata": {
+      "jihatsu": 62,
+      "houday": 130,
+      "tanki_nyusho": 51,
+      "homon_kango": 75,
+      "iryou_taio_flag": null
+    },
+    "okayama-okayama": {
+      "jihatsu": 139,
+      "houday": 171,
+      "tanki_nyusho": 58,
+      "homon_kango": 105,
+      "iryou_taio_flag": null
+    },
+    "osaka-osaka": {
+      "jihatsu": 964,
+      "houday": 984,
+      "tanki_nyusho": 229,
+      "homon_kango": 667,
+      "iryou_taio_flag": null
+    },
+    "osaka-sakai": {
+      "jihatsu": 135,
+      "houday": 159,
+      "tanki_nyusho": 30,
+      "homon_kango": 199,
+      "iryou_taio_flag": null
+    },
+    "saitama-saitama": {
+      "jihatsu": 189,
+      "houday": 230,
+      "tanki_nyusho": 72,
+      "homon_kango": 149,
+      "iryou_taio_flag": null
+    },
+    "shizuoka-hamamatsu": {
+      "jihatsu": 84,
+      "houday": 137,
+      "tanki_nyusho": 68,
+      "homon_kango": 98,
+      "iryou_taio_flag": null
+    },
+    "shizuoka-shizuoka": {
+      "jihatsu": 101,
+      "houday": 214,
+      "tanki_nyusho": 76,
+      "homon_kango": 74,
+      "iryou_taio_flag": null
+    },
+    "tokyo-adachi": {
+      "jihatsu": 43,
+      "houday": 66,
+      "tanki_nyusho": 13,
+      "homon_kango": 91,
+      "iryou_taio_flag": null
+    },
+    "tokyo-arakawa": {
+      "jihatsu": 17,
+      "houday": 21,
+      "tanki_nyusho": 3,
+      "homon_kango": 25,
+      "iryou_taio_flag": null
+    },
+    "tokyo-bunkyo": {
+      "jihatsu": 16,
+      "houday": 22,
+      "tanki_nyusho": 2,
+      "homon_kango": 30,
+      "iryou_taio_flag": null
+    },
+    "tokyo-chiyoda": {
+      "jihatsu": 8,
+      "houday": 5,
+      "tanki_nyusho": 1,
+      "homon_kango": 9,
+      "iryou_taio_flag": null
+    },
+    "tokyo-chofu": {
+      "jihatsu": 11,
+      "houday": 26,
+      "tanki_nyusho": 6,
+      "homon_kango": 31,
+      "iryou_taio_flag": null
+    },
+    "tokyo-chuo": {
+      "jihatsu": 19,
+      "houday": 20,
+      "tanki_nyusho": 2,
+      "homon_kango": 20,
+      "iryou_taio_flag": null
+    },
+    "tokyo-edogawa": {
+      "jihatsu": 51,
+      "houday": 70,
+      "tanki_nyusho": 10,
+      "homon_kango": 71,
+      "iryou_taio_flag": null
+    },
+    "tokyo-fuchu": {
+      "jihatsu": 24,
+      "houday": 30,
+      "tanki_nyusho": 6,
+      "homon_kango": 33,
+      "iryou_taio_flag": null
+    },
+    "tokyo-hachioji": {
+      "jihatsu": 66,
+      "houday": 105,
+      "tanki_nyusho": 30,
+      "homon_kango": 62,
+      "iryou_taio_flag": null
+    },
+    "tokyo-itabashi": {
+      "jihatsu": 36,
+      "houday": 48,
+      "tanki_nyusho": 8,
+      "homon_kango": 74,
+      "iryou_taio_flag": null
+    },
+    "tokyo-katsushika": {
+      "jihatsu": 29,
+      "houday": 41,
+      "tanki_nyusho": 11,
+      "homon_kango": 55,
+      "iryou_taio_flag": null
+    },
+    "tokyo-kita": {
+      "jihatsu": 23,
+      "houday": 36,
+      "tanki_nyusho": 8,
+      "homon_kango": 42,
+      "iryou_taio_flag": null
+    },
+    "tokyo-koto": {
+      "jihatsu": 39,
+      "houday": 52,
+      "tanki_nyusho": 3,
+      "homon_kango": 42,
+      "iryou_taio_flag": null
+    },
+    "tokyo-machida": {
+      "jihatsu": 27,
+      "houday": 56,
+      "tanki_nyusho": 20,
+      "homon_kango": 66,
+      "iryou_taio_flag": null
+    },
+    "tokyo-meguro": {
+      "jihatsu": 18,
+      "houday": 20,
+      "tanki_nyusho": 7,
+      "homon_kango": 38,
+      "iryou_taio_flag": null
+    },
+    "tokyo-minato": {
+      "jihatsu": 18,
+      "houday": 18,
+      "tanki_nyusho": 8,
+      "homon_kango": 36,
+      "iryou_taio_flag": null
+    },
+    "tokyo-mitaka": {
+      "jihatsu": 9,
+      "houday": 15,
+      "tanki_nyusho": 4,
+      "homon_kango": 21,
+      "iryou_taio_flag": null
+    },
+    "tokyo-musashino": {
+      "jihatsu": 14,
+      "houday": 17,
+      "tanki_nyusho": 3,
+      "homon_kango": 25,
+      "iryou_taio_flag": null
+    },
+    "tokyo-nakano": {
+      "jihatsu": 27,
+      "houday": 35,
+      "tanki_nyusho": 8,
+      "homon_kango": 33,
+      "iryou_taio_flag": null
+    },
+    "tokyo-nerima": {
+      "jihatsu": 38,
+      "houday": 49,
+      "tanki_nyusho": 17,
+      "homon_kango": 93,
+      "iryou_taio_flag": null
+    },
+    "tokyo-ota": {
+      "jihatsu": 46,
+      "houday": 67,
+      "tanki_nyusho": 6,
+      "homon_kango": 87,
+      "iryou_taio_flag": null
+    },
+    "tokyo-setagaya": {
+      "jihatsu": 58,
+      "houday": 58,
+      "tanki_nyusho": 19,
+      "homon_kango": 108,
+      "iryou_taio_flag": null
+    },
+    "tokyo-shibuya": {
+      "jihatsu": 14,
+      "houday": 13,
+      "tanki_nyusho": 5,
+      "homon_kango": 28,
+      "iryou_taio_flag": null
+    },
+    "tokyo-shinagawa": {
+      "jihatsu": 34,
+      "houday": 30,
+      "tanki_nyusho": 4,
+      "homon_kango": 39,
+      "iryou_taio_flag": null
+    },
+    "tokyo-shinjuku": {
+      "jihatsu": 28,
+      "houday": 27,
+      "tanki_nyusho": 8,
+      "homon_kango": 45,
+      "iryou_taio_flag": null
+    },
+    "tokyo-suginami": {
+      "jihatsu": 29,
+      "houday": 33,
+      "tanki_nyusho": 11,
+      "homon_kango": 67,
+      "iryou_taio_flag": null
+    },
+    "tokyo-sumida": {
+      "jihatsu": 25,
+      "houday": 37,
+      "tanki_nyusho": 2,
+      "homon_kango": 34,
+      "iryou_taio_flag": null
+    },
+    "tokyo-taito": {
+      "jihatsu": 13,
+      "houday": 19,
+      "tanki_nyusho": 3,
+      "homon_kango": 29,
+      "iryou_taio_flag": null
+    },
+    "tokyo-toshima": {
+      "jihatsu": 23,
+      "houday": 25,
+      "tanki_nyusho": 5,
+      "homon_kango": 39,
+      "iryou_taio_flag": null
+    },
+    "tokyo-nishitokyo": {
+      "jihatsu": 12,
+      "houday": 20,
+      "tanki_nyusho": 5,
+      "homon_kango": 20,
+      "iryou_taio_flag": null
+    },
+    "osaka-toyonaka": {
+      "jihatsu": 81,
+      "houday": 90,
+      "tanki_nyusho": 10,
+      "homon_kango": 84,
+      "iryou_taio_flag": null
+    }
+  },
+  "notes": "【集計方法】各CSVの事業所住所（市区町村）列（都道府県名＋市区町村名。番地以降の住所は含まれない）を、machikarute/data/verified/ の49自治体（id/name/pref）と文字列マッチングして集計した。東京23区・調布市/府中市/八王子市/町田市/三鷹市/武蔵野市は住所文字列の完全一致で判定。政令指定都市（札幌市・仙台市・さいたま市・千葉市・川崎市・相模原市・横浜市・新潟市・静岡市・浜松市・名古屋市・京都市・大阪市・堺市・神戸市・岡山市・広島市・北九州市・福岡市・熊本市）は「都道府県＋市名」で始まる住所（区表記を含む）をすべて市全体としてカウントし、区単位には分割していない。同一事業所番号（事業所番号列）の重複行は1件として集計。【資源の定義】jihatsu=児童発達支援（コード63）、houday=放課後等デイサービス（コード65）、tanki_nyusho=短期入所（コード24、障害福祉サービス全般の短期入所。医療的ケア児専用の抽出はできていない）、homon_kango=訪問看護ステーション数（介護保険サービス情報公表システムのjigyosho_130＝訪問看護、2025年12月末時点。医療保険のみで介護保険の指定を受けていない訪問看護ステーションは含まれない可能性があるため、実数よりやや少なく出る可能性がある）。【医療的ケア対応フラグ】WAM NETの当該オープンデータCSV（29列）には看護職員配置や医療的ケア児対応加算等の算定状況を示す列が存在しないため、iryou_taio_flagは全自治体でnull（未取得）とした。サービス毎の詳細な体制（医療的ケア対応可否）を機械集計するには、各都道府県が公表する報酬算定状況の別データ、または事業所単位の指定内容公表データを個別に参照する必要がある。【留意点】自治体によってはjihatsu/houdayの比率が大きく偏る場合がある（例：福岡市はjihatsu=56件に対しhouday=351件）。これは児童福祉法第21条の5の15第5項に基づく特定障害児通所支援の総量規制がサービス種別ごとに異なる強度で運用されていることによる可能性があり、データ集計上の誤りではなく行政上の実態を反映している可能性がある（要現地確認）。検証として世田谷区のjihatsu集計値（58件）をLITALICO発達ナビの検索結果件数（64件、2026年7月時点のリアルタイム表示）と比較したところ、概ね近い値だった（差分はWAM NET側のスナップショット時点＝2026年3月末と民間ポータル側のリアルタイム掲載の時点差によるものと考えられる）。本データは全体像の把握を目的とした機械集計であり、個別事業所の正確な最新状況は各自治体・事業所への確認が必要。"
+}

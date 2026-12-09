@@ -1,0 +1,62 @@
+{
+  "id": "fukuoka-kitakyushu",
+  "generated_at": "2026-07-11",
+  "guideline_version": "v1.2",
+  "themes": {
+    "hoiku": {
+      "kotae": {
+        "status": "ichibu",
+        "text": "専用の受入れ制度は確認できませんが、医療的ケア児コーディネーターが通園の相談に対応しています"
+      },
+      "wakatta": [
+        { "text": "医療的ケア児の保育所受け入れに関する専用の要綱・制度ページは、市サイトでは確認できませんでした", "source_ref": "l1:hoiku_ukeire" },
+        { "text": "医療的ケア児コーディネーターが、通園する保育園や就学についての相談に対応しています", "source_ref": "l1:hoiku_ukeire" },
+        { "text": "市立保育所には、医療的ケア・保健業務を行う看護師の配置（会計年度任用職員）の募集実績があります", "source_ref": "l1:hoiku_ukeire" }
+      ]
+    },
+    "gakko": {
+      "kotae": {
+        "status": "fumei",
+        "text": "この街の記録からは、まだはっきり分かりません"
+      },
+      "wakatta": []
+    },
+    "respite": {
+      "kotae": {
+        "status": "fumei",
+        "text": "この街の記録からは、まだはっきり分かりません"
+      },
+      "wakatta": []
+    },
+    "saigai": {
+      "kotae": {
+        "status": "ichibu",
+        "text": "たん吸引器などの助成はありますが、非常用電源の給付制度は確認できませんでした"
+      },
+      "wakatta": [
+        { "text": "電気式たん吸引器の基準額は56,400円で、原則6歳以上が対象です", "source_ref": "l1:kyuin_ki" },
+        { "text": "小児慢性特定疾病児童等は、電気式たん吸引器が別枠で62,040円です", "source_ref": "l1:kyuin_ki" },
+        { "text": "パルスオキシメーターは、人工呼吸器装着の小児慢性特定疾病児童等では173,250円です", "source_ref": "l1:pulse_oximeter" },
+        { "text": "非常用電源・発電機・蓄電池の給付や補助制度は確認できませんでした", "source_ref": "l1:hijo_dengen" }
+      ]
+    },
+    "soudan": {
+      "kotae": {
+        "status": "aru",
+        "text": "市立総合療育センター地域支援室に、医療的ケア児コーディネーターがいます"
+      },
+      "wakatta": [
+        { "text": "北九州市立総合療育センター（地域支援室）に、医療的ケア児コーディネーターを配置しています", "source_ref": "l1:coordinator" },
+        { "text": "電話093-922-6886で、月曜から金曜8時30分から17時まで相談できます", "source_ref": "l1:coordinator" },
+        { "text": "通園や就学、災害時の対応、在宅生活についての相談に対応しています", "source_ref": "l1:coordinator" }
+      ]
+    },
+    "ikou": {
+      "kotae": {
+        "status": "fumei",
+        "text": "この街の記録からは、まだはっきり分かりません"
+      },
+      "wakatta": []
+    }
+  }
+}

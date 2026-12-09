@@ -1,0 +1,7 @@
+.DS_Store
+.hallmark/log.json
+.env
+.env.*
+!.env.example
+node_modules/
+*.log

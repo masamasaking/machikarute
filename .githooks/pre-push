@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+# pre-push hook — AI開発標準（B方式）§10.3 の機械的補助防壁。
+# main への直接 push を拒否する（統合は PR で行う）。
+# 有効化: リポジトリ直下で `scripts/enable-hooks.sh`（= git config core.hooksPath .githooks）。
+# 注意: これはローカルの弱い防壁（別clone・GitHub UI/API では効かない）。恒久強制は GitHub Pro の branch protection（標準§8）。
+# CI・hooks の迂回（--no-verify 等）は標準§2で禁止。
+set -euo pipefail
+
+protected="refs/heads/main"
+
+# stdin: 「<local ref> <local sha> <remote ref> <remote sha>」が push 対象ごとに来る。
+while read -r _local_ref _local_sha remote_ref _remote_sha; do
+  if [[ "$remote_ref" == "$protected" ]]; then
+    echo "✋ pre-push: main への直接 push は禁止です（AI開発標準 §10.2）。" >&2
+    echo "   作業ブランチを push し、PR で統合してください。" >&2
+    exit 1
+  fi
+done
+
+exit 0

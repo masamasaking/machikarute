@@ -1,0 +1,131 @@
+{
+  "id": "tokyo-edogawa",
+  "name": "江戸川区",
+  "pref": "東京都",
+  "collected_at": "2026-07-11",
+  "items": {
+    "kodomo_iryo": {
+      "status": "found",
+      "summary": "高校3年生相当（18歳到達後の最初の3月31日）まで、通院・入院とも自己負担なし。所得制限なしと明記。",
+      "details": {
+        "tsuin_made": "18歳年度末（高校3年生相当）",
+        "nyuin_made": "18歳年度末（高校3年生相当）",
+        "shotoku_seigen": false,
+        "jiko_futan": "なし（都外医療機関受診時は一旦支払い後に払い戻し）"
+      },
+      "source": {
+        "url": "https://www.city.edogawa.tokyo.jp/e049/kosodate/kosodate/teateshien/iryoujosei.html",
+        "quote": "高校3年生相当の年齢まで（18歳到達後の最初の3月31日まで）。保護者の所得制限はありません。",
+        "page_title": "子ども医療費助成制度　江戸川区ホームページ"
+      },
+      "confidence": "high"
+    },
+    "judo_iryo": {
+      "status": "found",
+      "summary": "身障1・2級（内部障害3級まで）・愛の手帳1・2度・精神1級が対象のマル障。非課税者は自己負担なし、課税者は1割（月上限あり）。所得制限あり。",
+      "details": {
+        "taisho": "身体障害者手帳1・2級、内部障害3級まで、愛の手帳1・2度、精神障害者保健福祉手帳1級（65歳以上の新規手帳取得者は対象外）",
+        "shotoku_seigen": true,
+        "jiko_futan": "住民税非課税者は自己負担なし、課税者は1割（外来のみは月18,000円・年間上限144,000円）"
+      },
+      "source": {
+        "url": "https://www.city.edogawa.tokyo.jp/e041/kenko/fukushikaigo/shogaisha/iryo/marusho.html",
+        "quote": "身体障害者手帳1・2級、内部障害（心臓、じん臓、呼吸器、ぼうこう、直腸、小腸、肝臓、ヒト免疫不全ウィルスによる免疫又は肝臓の機能障害）3級まで、愛の手帳1・2度、精神障害者保健福祉手帳1級。非課税者：自己負担なし、課税者：自己負担1割。",
+        "page_title": "心身障害者医療費助成（マル障・都制度）　江戸川区ホームページ"
+      },
+      "confidence": "high"
+    },
+    "kyuin_ki": {
+      "status": "found",
+      "summary": "電気式たん吸引器は基準額56,400円（耐用年数5年）。6歳以上で呼吸器機能障害3級以上または同程度の人が対象。",
+      "details": {
+        "kijun_gaku": 56400,
+        "taisho": "6歳以上で呼吸器機能障害3級以上または同程度の方"
+      },
+      "source": {
+        "url": "https://www.city.edogawa.tokyo.jp/e041/kenko/fukushikaigo/shogaisha/service/seikatsu/yogu/kyufu/naibu.html",
+        "quote": "電気式たん吸引器 基準額 56,400円 耐用年数 5年 6歳以上で呼吸器3級以上または同程度の方",
+        "page_title": "日常生活用具給付対象用具一覧（内部障害）　江戸川区ホームページ"
+      },
+      "confidence": "high"
+    },
+    "pulse_oximeter": {
+      "status": "found",
+      "summary": "動脈血中酸素飽和度測定器（パルスオキシメーター）は基準額70,000円（耐用年数5年）。6歳以上で呼吸器機能障害3級以上または同程度の人が対象。",
+      "details": {
+        "kijun_gaku": 70000,
+        "taisho": "6歳以上で呼吸器機能障害3級以上または同程度の方"
+      },
+      "source": {
+        "url": "https://www.city.edogawa.tokyo.jp/e041/kenko/fukushikaigo/shogaisha/service/seikatsu/yogu/kyufu/naibu.html",
+        "quote": "動脈血中酸素飽和度測定器（パルスオキシメーター） 基準額 70,000円 耐用年数 5年 6歳以上で呼吸器3級以上または同程度の方",
+        "page_title": "日常生活用具給付対象用具一覧（内部障害）　江戸川区ホームページ"
+      },
+      "confidence": "high"
+    },
+    "hijo_dengen": {
+      "status": "found",
+      "summary": "在宅人工呼吸器使用者に自家発電装置（上限212,000円）または蓄電池（上限104,000円）を給付。災害時個別支援計画への記載が要件。",
+      "details": {
+        "kijun_gaku": 212000,
+        "kijun_gaku_kubun": {
+          "自家発電装置（カセットボンベ式）": 212000,
+          "蓄電池（定格出力300W以上・正弦波交流出力）": 104000
+        },
+        "seido_mei": "在宅人工呼吸器使用者自家発電装置等給付事業",
+        "taisho": "在宅人工呼吸器使用者災害時個別支援計画を作成しており、自家発電装置等を準備する必要があることの記載がある区内在住者（他の公的制度で給付を受けられない方・未所持の方）"
+      },
+      "source": {
+        "url": "https://www.city.edogawa.tokyo.jp/e041/kenko/iryo/iryo/josei/zaitakuzinkoukokyuuki.html",
+        "quote": "自家発電装置（カセットボンベ式）：実費額又は212,000円のいずれか少ない額を区が費用負担します。蓄電池：実費額又は104,000円のいずれか少ない額を区が費用負担します。",
+        "page_title": "在宅人工呼吸器使用者自家発電装置等給付事業　江戸川区ホームページ"
+      },
+      "confidence": "high"
+    },
+    "dokuji_teate": {
+      "status": "found",
+      "summary": "障害児（20歳未満）には児童育成手当（障害手当）として児童1人につき月額15,500円。所得制限あり。区の心身障害者福祉手当は20歳以上が対象。",
+      "details": {
+        "seido_mei": "児童育成手当（障害手当）",
+        "getsu_gaku": 15500,
+        "taisho": "身体障害者手帳1級～2級程度、愛の手帳1度～3度程度、脳性まひ・進行性筋萎縮症の20歳未満の児童を養育する方",
+        "shotoku_seigen": true,
+        "note": "心身障害者福祉手当（月額15,500円/7,750円）は20歳以上が対象で、公式ページに「20歳未満の方は児童育成手当（障害手当）のページをご覧ください」とある"
+      },
+      "source": {
+        "url": "https://www.city.edogawa.tokyo.jp/e041/kenko/fukushikaigo/shogaisha/teate/teate/jidoikusei.html",
+        "quote": "児童一人につき15,500円。身体障害者手帳1級～2級程度、愛の手帳1度～3度程度、脳性まひ、進行性筋萎縮症（の20歳未満の児童を養育する方）。所得制限限度額（扶養0人の場合3,661,000円）",
+        "page_title": "児童育成手当（障害手当）　江戸川区ホームページ"
+      },
+      "confidence": "high"
+    },
+    "hoiku_ukeire": {
+      "status": "found",
+      "summary": "医療的ケア児枠を設けた認可保育施設4園（区立3園＝各1名程度、私立タムスわんぱく保育園一之江＝医ケア児枠・障害児枠計10名）で受け入れ。吸引・経管栄養・導尿等11項目に対応。",
+      "details": {
+        "taisei": "受入施設：小松川第三保育園（区立・1名程度）、江戸川二丁目保育園（区立・1名程度）、清新第一保育園（区立・1名程度）、タムスわんぱく保育園一之江（私立・医療的ケア児枠と障害児枠合わせて10名）。対応可能な医療的ケア：吸引（口鼻腔内・エアウェイ内・気管カニューレ内）、経管栄養（チューブ・胃ろう・腸ろう）、導尿、エアウェイの管理、定時の薬液吸入・与薬、気管切開部の衛生管理、血糖測定、酸素吸入、ストマの管理等。要件：1歳児クラス以上、主治医により集団生活可能と認められること、家庭で状態が安定していること等",
+        "madoguchi": "保育課保育係（電話 03-5662-0066、事前予約制）"
+      },
+      "source": {
+        "url": "https://www.city.edogawa.tokyo.jp/e048/kosodate/kosodate/hoiku/azukeru/medicalcare.html",
+        "quote": "受入要件：主治医により集団生活が可能と認められていること、家庭での生活において状態が安定していること。対応可能な医療的ケア：吸引（口鼻腔内・エアウェイ内・気管カニューレ内）、経管栄養、導尿、エアウェイの管理、定時の薬液吸入・与薬（等）",
+        "page_title": "医療的ケア児枠・障害児枠での申し込み　江戸川区ホームページ"
+      },
+      "confidence": "high"
+    },
+    "coordinator": {
+      "status": "found",
+      "summary": "医療的ケア児コーディネーターを区立希望の家に配置。情報提供と保健・医療・障害福祉・保育・教育の機関連携を担う。「えどがわ医療的ケア児ガイド」も発行。",
+      "details": {
+        "madoguchi": "江戸川区立希望の家（江戸川区江戸川5丁目32番6号）に医療的ケア児コーディネーターを配置。受付：月〜金 8時30分〜17時30分",
+        "renraku": "電話 03-3680-1531 / FAX 03-5605-3271"
+      },
+      "source": {
+        "url": "https://www.city.edogawa.tokyo.jp/e041/kenko/fukushikaigo/shogaisha/sodan/ikeaji/coodinator.html",
+        "quote": "医療的ケア児等に対する支援のための地域づくりを推進する役割を担うコーディネーターを配置しました。",
+        "page_title": "医療的ケア児コーディネーター　江戸川区ホームページ"
+      },
+      "confidence": "high"
+    }
+  }
+}

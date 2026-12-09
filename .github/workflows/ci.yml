@@ -1,0 +1,65 @@
+name: CI
+
+# AI開発標準（B方式）の自動ゲート。失敗したらマージ・デプロイしない。
+# 対象: PR と main への push。データ検証・ビルド・生成物ドリフト・秘密情報混入を機械で止める。
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: データ検証（4本すべてエラー0件・非0終了で失敗）
+        run: |
+          node scripts/validate.mjs
+          node scripts/validate-gikai.mjs
+          node scripts/yasashii/validate-yasashii.mjs
+          node scripts/genzaichi/validate-genzaichi.mjs
+
+      - name: 自動テスト（node:test・依存なし。データ整合・比較ロジック・アクセシビリティ基本）
+        # todo 付きのテストは既知の課題（承認待ち）で、失敗しても緑のまま TODO として報告される
+        run: node --test tests/*.test.mjs
+
+      - name: JSONパース検査（data/ 配下の全JSON）
+        run: |
+          fail=0
+          while IFS= read -r -d '' f; do
+            if ! node -e "JSON.parse(require('fs').readFileSync(process.argv[1],'utf8'))" "$f" 2>/dev/null; then
+              echo "INVALID JSON: $f"; fail=1
+            fi
+          done < <(find data -name '*.json' -print0)
+          exit $fail
+
+      - name: ビルド → 生成物ドリフト検査（コミット済み app/ とソースの不一致を止める）
+        run: |
+          node scripts/build-data.mjs
+          node scripts/build-layers.mjs
+          if ! git diff --exit-code -- app/; then
+            echo "DRIFT: app/ の生成物が data/ ソースと一致しません。ローカルで build を回して再コミットしてください。" >&2
+            exit 1
+          fi
+
+      - name: 秘密情報の混入検査（追跡ファイルのみ）
+        run: |
+          # .env の追跡混入
+          if git ls-files | grep -E '(^|/)\.env($|\.)' | grep -v '\.env\.example$'; then
+            echo "SECRET: .env が追跡対象に含まれています。" >&2; exit 1
+          fi
+          # 鍵・トークンらしき文字列（自身のワークフロー定義は除外）
+          if git grep -nE -- '-----BEGIN [A-Z ]*PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9]{36}|AKIA[0-9A-Z]{16}|xox[baprs]-[A-Za-z0-9-]{10,}' -- . ':(exclude).github/workflows/*'; then
+            echo "SECRET: 鍵/トークンらしき文字列が検出されました。" >&2; exit 1
+          fi
+          echo "OK: 秘密情報の混入なし"

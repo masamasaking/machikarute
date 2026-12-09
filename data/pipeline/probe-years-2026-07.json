@@ -1,0 +1,444 @@
+{
+  "aichi-nagoya": {
+    "hits_by_year": {
+      "2017": 1,
+      "2018": 10,
+      "2019": 3,
+      "2021": 8,
+      "2022": 10,
+      "2023": 53,
+      "2024": 137,
+      "2025": 49,
+      "2026": 4
+    },
+    "checked_at": "2026-07-11T06:04:43.605Z",
+    "error": null
+  },
+  "chiba-chiba": {
+    "hits_by_year": {
+      "2026": 94
+    },
+    "checked_at": "2026-07-11T06:04:43.605Z",
+    "error": null
+  },
+  "fukuoka-fukuoka": {
+    "hits_by_year": {
+      "2026": 113
+    },
+    "checked_at": "2026-07-11T06:04:43.605Z",
+    "error": null
+  },
+  "fukuoka-kitakyushu": {
+    "hits_by_year": {
+      "2017": 6,
+      "2018": 6,
+      "2019": 11,
+      "2020": 7,
+      "2021": 19,
+      "2022": 61,
+      "2023": 58,
+      "2024": 12,
+      "2025": 31,
+      "2026": 10
+    },
+    "checked_at": "2026-07-11T06:04:43.605Z",
+    "error": null
+  },
+  "hiroshima-hiroshima": {
+    "hits_by_year": {},
+    "checked_at": "2026-07-11T06:04:43.605Z",
+    "error": null
+  },
+  "hokkaido-sapporo": {
+    "hits_by_year": {},
+    "checked_at": "2026-07-11T06:04:43.605Z",
+    "error": null
+  },
+  "hyogo-kobe": {
+    "hits_by_year": {
+      "2026": 62
+    },
+    "checked_at": "2026-07-11T06:04:43.605Z",
+    "error": null
+  },
+  "kanagawa-kawasaki": {
+    "hits_by_year": {},
+    "checked_at": "2026-07-11T06:04:43.605Z",
+    "error": null
+  },
+  "kanagawa-sagamihara": {
+    "hits_by_year": {
+      "2019": 33,
+      "2020": 31,
+      "2021": 30,
+      "2022": 45,
+      "2023": 26,
+      "2024": 20,
+      "2025": 12,
+      "2026": 8
+    },
+    "checked_at": "2026-07-11T06:04:43.605Z",
+    "error": null
+  },
+  "kanagawa-yokohama": {
+    "hits_by_year": {
+      "2017": 15,
+      "2018": 38,
+      "2019": 33,
+      "2020": 55,
+      "2021": 35,
+      "2022": 95,
+      "2023": 69,
+      "2024": 51,
+      "2025": 72,
+      "2026": 6
+    },
+    "checked_at": "2026-07-11T06:04:43.605Z",
+    "error": null
+  },
+  "kumamoto-kumamoto": {
+    "hits_by_year": {},
+    "checked_at": "2026-07-11T06:04:43.605Z",
+    "error": null
+  },
+  "kyoto-kyoto": {
+    "hits_by_year": {
+      "2017": 5,
+      "2018": 29,
+      "2019": 23,
+      "2020": 20,
+      "2021": 20,
+      "2022": 29,
+      "2023": 49,
+      "2024": 32,
+      "2025": 14
+    },
+    "checked_at": "2026-07-11T06:04:43.605Z",
+    "error": null
+  },
+  "miyagi-sendai": {
+    "hits_by_year": {
+      "2026": 73
+    },
+    "checked_at": "2026-07-11T06:04:43.605Z",
+    "error": null
+  },
+  "niigata-niigata": {
+    "hits_by_year": null,
+    "checked_at": "2026-07-11T06:04:43.605Z",
+    "error": "年別取得未対応family: niigata_shitsumon"
+  },
+  "okayama-okayama": {
+    "hits_by_year": {
+      "2017": 2,
+      "2019": 5,
+      "2020": 5,
+      "2021": 11,
+      "2022": 33,
+      "2023": 13,
+      "2024": 16,
+      "2025": 22,
+      "2026": 4
+    },
+    "checked_at": "2026-07-11T06:04:43.605Z",
+    "error": null
+  },
+  "osaka-osaka": {
+    "hits_by_year": {
+      "2017": 1,
+      "2019": 18,
+      "2020": 25,
+      "2021": 12,
+      "2022": 16,
+      "2023": 2,
+      "2024": 15,
+      "2025": 2,
+      "2026": 19
+    },
+    "checked_at": "2026-07-11T06:04:43.605Z",
+    "error": null
+  },
+  "osaka-sakai": {
+    "hits_by_year": {},
+    "checked_at": "2026-07-11T06:04:43.605Z",
+    "error": null
+  },
+  "saitama-saitama": {
+    "hits_by_year": {
+      "2017": 9,
+      "2018": 4,
+      "2019": 20,
+      "2020": 51,
+      "2021": 55,
+      "2022": 33,
+      "2023": 61,
+      "2024": 21,
+      "2025": 24,
+      "2026": 6
+    },
+    "checked_at": "2026-07-11T06:04:43.605Z",
+    "error": null
+  },
+  "shizuoka-hamamatsu": {
+    "hits_by_year": {
+      "2017": 1,
+      "2018": 8,
+      "2019": 4,
+      "2020": 9,
+      "2021": 20,
+      "2022": 26,
+      "2023": 14,
+      "2024": 19,
+      "2025": 23
+    },
+    "checked_at": "2026-07-11T06:04:43.605Z",
+    "error": null
+  },
+  "shizuoka-shizuoka": {
+    "hits_by_year": {
+      "2026": 39
+    },
+    "checked_at": "2026-07-11T06:04:43.605Z",
+    "error": null
+  },
+  "tokyo-arakawa": {
+    "hits_by_year": {
+      "2019": 1,
+      "2020": 30,
+      "2021": 20,
+      "2022": 69,
+      "2023": 16,
+      "2024": 11,
+      "2025": 17,
+      "2026": 6
+    },
+    "checked_at": "2026-07-11T06:04:43.605Z",
+    "error": null
+  },
+  "tokyo-bunkyo": {
+    "hits_by_year": {
+      "2026": 163
+    },
+    "checked_at": "2026-07-11T06:04:43.605Z",
+    "error": null
+  },
+  "tokyo-chofu": {
+    "hits_by_year": {},
+    "checked_at": "2026-07-11T06:04:43.605Z",
+    "error": null
+  },
+  "tokyo-fuchu": {
+    "hits_by_year": {
+      "2026": 64
+    },
+    "checked_at": "2026-07-11T06:04:43.605Z",
+    "error": null
+  },
+  "tokyo-hachioji": {
+    "hits_by_year": {
+      "2026": 65
+    },
+    "checked_at": "2026-07-11T06:04:43.605Z",
+    "error": null
+  },
+  "tokyo-itabashi": {
+    "hits_by_year": {},
+    "checked_at": "2026-07-11T06:04:43.605Z",
+    "error": null
+  },
+  "tokyo-kita": {
+    "hits_by_year": {
+      "2016": 2,
+      "2017": 11,
+      "2018": 16,
+      "2019": 5,
+      "2020": 20,
+      "2021": 13,
+      "2022": 42,
+      "2023": 39,
+      "2024": 22,
+      "2025": 13,
+      "2026": 2
+    },
+    "checked_at": "2026-07-11T06:04:43.605Z",
+    "error": null
+  },
+  "tokyo-koto": {
+    "hits_by_year": {
+      "2026": 72
+    },
+    "checked_at": "2026-07-11T06:04:43.605Z",
+    "error": null
+  },
+  "tokyo-machida": {
+    "hits_by_year": {},
+    "checked_at": "2026-07-11T06:04:43.605Z",
+    "error": null
+  },
+  "tokyo-minato": {
+    "hits_by_year": {},
+    "checked_at": "2026-07-11T06:04:43.605Z",
+    "error": null
+  },
+  "tokyo-mitaka": {
+    "hits_by_year": {
+      "2026": 109
+    },
+    "checked_at": "2026-07-11T06:04:43.605Z",
+    "error": null
+  },
+  "tokyo-musashino": {
+    "hits_by_year": {
+      "2026": 66
+    },
+    "checked_at": "2026-07-11T06:04:43.605Z",
+    "error": null
+  },
+  "tokyo-nerima": {
+    "hits_by_year": {
+      "2017": 12,
+      "2018": 11,
+      "2019": 35,
+      "2020": 25,
+      "2021": 66,
+      "2022": 43,
+      "2023": 44,
+      "2024": 51,
+      "2025": 30,
+      "2026": 17
+    },
+    "checked_at": "2026-07-11T06:04:43.605Z",
+    "error": null
+  },
+  "tokyo-ota": {
+    "hits_by_year": {},
+    "checked_at": "2026-07-11T06:04:43.605Z",
+    "error": null
+  },
+  "tokyo-setagaya": {
+    "hits_by_year": {},
+    "checked_at": "2026-07-11T06:04:43.605Z",
+    "error": null
+  },
+  "tokyo-shibuya": {
+    "hits_by_year": {
+      "2017": 2,
+      "2018": 1,
+      "2020": 11,
+      "2021": 14,
+      "2022": 8,
+      "2023": 12,
+      "2024": 11,
+      "2025": 18
+    },
+    "checked_at": "2026-07-11T06:04:43.605Z",
+    "error": null
+  },
+  "tokyo-shinjuku": {
+    "hits_by_year": {
+      "2017": 12,
+      "2018": 15,
+      "2019": 24,
+      "2020": 13,
+      "2021": 14,
+      "2022": 22,
+      "2023": 14,
+      "2024": 25,
+      "2025": 19,
+      "2026": 5
+    },
+    "checked_at": "2026-07-11T06:04:43.605Z",
+    "error": null
+  },
+  "tokyo-suginami": {
+    "hits_by_year": {},
+    "checked_at": "2026-07-11T06:04:43.605Z",
+    "error": null
+  },
+  "tokyo-sumida": {
+    "hits_by_year": {
+      "2016": 1,
+      "2017": 6,
+      "2018": 12,
+      "2019": 12,
+      "2020": 6,
+      "2021": 25,
+      "2022": 72,
+      "2023": 18,
+      "2024": 21,
+      "2025": 12,
+      "2026": 3
+    },
+    "checked_at": "2026-07-11T06:04:43.605Z",
+    "error": null
+  },
+  "tokyo-taito": {
+    "hits_by_year": {},
+    "checked_at": "2026-07-11T06:04:43.605Z",
+    "error": null
+  },
+  "tokyo-adachi": {
+    "hits_by_year": null,
+    "checked_at": "2026-07-11T06:04:43.605Z",
+    "manual": true,
+    "manual_reason": "kaigiroku.asp配下がai_webyomi_token(CSRFトークン)を要する2段階セッション方式で、単純GET/POSTでの機械照会が確認できなかった"
+  },
+  "tokyo-chiyoda": {
+    "hits_by_year": null,
+    "checked_at": "2026-07-11T06:04:43.605Z",
+    "manual": true,
+    "manual_reason": "dbsr系だがサーバー側が独自エラー画面(DB Search / code 1031)を返し実データに到達できない。TLS証明書のホスト名不一致もあり(2026-07-11実測で確認)"
+  },
+  "tokyo-chuo": {
+    "hits_by_year": null,
+    "checked_at": "2026-07-11T06:04:43.605Z",
+    "manual": true,
+    "manual_reason": "index.cgiへの複雑なPOST(年度・会議体チェックボックス多数)が必要なカスタムシステムで、ヒット件数を機械抽出できる形を確認できなかった"
+  },
+  "tokyo-edogawa": {
+    "hits_by_year": null,
+    "checked_at": "2026-07-11T06:04:43.605Z",
+    "manual": true,
+    "manual_reason": "足立区と同じ「ai_webyomi_token」方式のシステムで、単純GET/POSTでの機械照会が確認できなかった"
+  },
+  "tokyo-katsushika": {
+    "hits_by_year": null,
+    "checked_at": "2026-07-11T06:04:43.605Z",
+    "manual": true,
+    "manual_reason": "kensakusystem.jp(サファイア系)。cgi-bin3/See.exe直叩きでのヒット件数取得を確認できなかった"
+  },
+  "tokyo-meguro": {
+    "hits_by_year": null,
+    "checked_at": "2026-07-11T06:04:43.605Z",
+    "manual": true,
+    "manual_reason": "葛飾区と同じkensakusystem.jp(サファイア系)。ヒット件数取得を確認できなかった"
+  },
+  "tokyo-nakano": {
+    "hits_by_year": null,
+    "checked_at": "2026-07-11T06:04:43.605Z",
+    "manual": true,
+    "manual_reason": "独自POSTフォーム(search.html)でヒット件数抽出の形を確認できなかった"
+  },
+  "tokyo-shinagawa": {
+    "hits_by_year": null,
+    "checked_at": "2026-07-11T06:04:43.605Z",
+    "manual": true,
+    "manual_reason": "独自システム(Template=search-phrase系)。CSRFトークン(meta csrf-token)があり単純な機械照会で安定して件数が取れるか確認できなかった"
+  },
+  "tokyo-toshima": {
+    "hits_by_year": null,
+    "checked_at": "2026-07-11T06:04:43.605Z",
+    "manual": true,
+    "manual_reason": "葛飾区と同じkensakusystem.jp(サファイア系)。ヒット件数取得を確認できなかった"
+  },
+  "osaka-toyonaka": {
+    "hits_by_year": {
+      "2023": 1,
+      "2024": 8,
+      "2025": 17,
+      "2026": 2
+    },
+    "checked_at": "2026-07-20",
+    "error": null
+  }
+}

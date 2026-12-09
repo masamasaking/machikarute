@@ -1,0 +1,133 @@
+{
+  "id": "tokyo-sumida",
+  "name": "墨田区",
+  "pref": "東京都",
+  "collected_at": "2026-07-11",
+  "items": {
+    "kodomo_iryo": {
+      "status": "found",
+      "summary": "通院・入院とも18歳年度末まで、医療証の提示で窓口負担なし。所得制限の記載はありません。",
+      "details": {
+        "tsuin_made": "18歳年度末（18歳到達後最初の3月31日まで）",
+        "nyuin_made": "18歳年度末（18歳到達後最初の3月31日まで）",
+        "shotoku_seigen": false,
+        "shotoku_seigen_kisai_nashi": true,
+        "jiko_futan": "なし（保険診療の自己負担分を支払わずに医療の給付が受けられる）"
+      },
+      "source": {
+        "url": "https://www.city.sumida.lg.jp/kosodate_kyouiku/kosodate_site/teate_jyosei_shien/teate_zyosei/jyosei/nyuuyouji_iryouhi.html",
+        "quote": "対象は「18歳到達後最初の3月31日までの間にある方」の入院・通院。医療証を使用した場合「保険診療の自己負担分を支払わずに、医療の給付が受けられます」",
+        "page_title": "子どもの医療費の助成【マル乳・マル子・マル青】 墨田区公式ホームページ"
+      },
+      "confidence": "high",
+      "note": "所得制限は公式ページに記載なし（「所得制限なし」の明記ではない）。"
+    },
+    "judo_iryo": {
+      "status": "found",
+      "summary": "身体障害者手帳1・2級（内部障害は3級も）、愛の手帳1・2度、精神1級の方の医療費を助成（マル障・都の制度）。所得制限あり、課税世帯は1割負担。",
+      "details": {
+        "taisho": "身体障害者手帳1・2級（内部障害は3級も含む）、愛の手帳1・2度、精神障害者保健福祉手帳1級",
+        "shotoku_seigen": true,
+        "jiko_futan": "住民税課税世帯は1割負担（限度額あり）。非課税世帯は自己負担なし"
+      },
+      "source": {
+        "url": "https://www.city.sumida.lg.jp/kenko_fukushi/syougai/teate_nenkin_iryou/sinsin_syougaisya.html",
+        "quote": "対象は身体障害者手帳1〜2級（内部障害は3級も含む）、愛の手帳1〜2度、精神障害者保健福祉手帳1級。課税世帯は「1割負担・限度額あり」、非課税世帯は自己負担なし。本人の所得（20歳未満は被保険者/世帯主）が所得制限基準の限度額を超える場合は対象外。",
+        "page_title": "心身障害者医療費助成制度（マル障・都の制度） - 墨田区"
+      },
+      "confidence": "high"
+    },
+    "kyuin_ki": {
+      "status": "found",
+      "summary": "たん吸引器・ネブライザーは呼吸器機能障害3級以上または同程度の障害者（児）、難病患者等に給付されます（原則1割負担）。基準額の金額は公開資料に記載がありません。",
+      "details": {
+        "kijun_gaku": null,
+        "taisho": "呼吸器機能障害3級以上または同程度の身体障害者（児）で必要と認められる方、難病患者等で呼吸器機能に障害のある方"
+      },
+      "source": {
+        "url": "https://www.city.sumida.lg.jp/kenko_fukushi/syougai/kaiteki/nitizyouyougu.files/syunoku.docx",
+        "quote": "「たん吸引器　呼吸器機能障害3級以上または同程度の身体障害者（児）で必要と認められる方」「難病患者等　呼吸器機能に障害のある方」。給付ページ本文「原則1割の自己負担があります。世帯の中に区市町村民税所得割額が46万円以上の方がいる場合は給付対象外です。」",
+        "page_title": "日常生活用具 種目一覧（墨田区）"
+      },
+      "confidence": "medium",
+      "note": "種目一覧（Word）に基準額の記載なし。給付本体ページは https://www.city.sumida.lg.jp/kenko_fukushi/syougai/kaiteki/nitizyouyougu.html 。世帯に区市町村民税所得割46万円以上の人がいると給付対象外（所得制限あり）。"
+    },
+    "pulse_oximeter": {
+      "status": "found",
+      "summary": "パルスオキシメーターは呼吸機能障害3級以上等の学齢児以上、または人工呼吸器装着が必要な難病患者等に給付。基準額の金額は公開資料に記載がありません。",
+      "details": {
+        "kijun_gaku": null,
+        "taisho": "呼吸機能障害3級以上または同程度の身体障害者（児）で必要と認められる方（学齢児以上）、難病患者等で人工呼吸器の装着が必要な方"
+      },
+      "source": {
+        "url": "https://www.city.sumida.lg.jp/kenko_fukushi/syougai/kaiteki/nitizyouyougu.files/syunoku.docx",
+        "quote": "「血中酸素飽和度測定器（パルスオキシメーター）　呼吸機能障害3 級以上または同程度の身体障害者（児）で必要と認められる方　学齢児以上」「難病患者等　人工呼吸器の装着が必要な方」",
+        "page_title": "日常生活用具 種目一覧（墨田区）"
+      },
+      "confidence": "medium",
+      "note": "身体障害者手帳ルートには「学齢児以上」の年齢要件がある（未就学の医療的ケア児は難病患者等ルートでの該当可否を要確認）。基準額の記載なし。"
+    },
+    "hijo_dengen": {
+      "status": "found",
+      "summary": "人工呼吸器使用者のうち墨田区災害時個別支援計画が策定されている方に、自家発電機または蓄電池のいずれか1種目を日常生活用具として給付。金額は非公表。",
+      "details": {
+        "kijun_gaku": null,
+        "seido_mei": "日常生活用具給付（自家発電機・蓄電池）",
+        "taisho": "人工呼吸器使用者のうち、墨田区災害時個別支援計画が策定されている者（児）。自家発電機または蓄電池のいずれか1種目に限る"
+      },
+      "source": {
+        "url": "https://www.city.sumida.lg.jp/kenko_fukushi/syougai/kaiteki/nitizyouyougu.files/syunoku.docx",
+        "quote": "「自家発電機　人工呼吸器使用者のうち、墨田区災害時個別支援計画が策定されている者（児）　給付は自家発電機または蓄電池のいずれか１種目に限る」「蓄電池　（同上）」",
+        "page_title": "日常生活用具 種目一覧（墨田区）"
+      },
+      "confidence": "medium",
+      "note": "基準額は公開資料に記載なし。障害者福祉課障害者相談係 03-5608-6165 に要確認。"
+    },
+    "dokuji_teate": {
+      "status": "found",
+      "summary": "20歳未満の重度障害児には児童育成手当（障害手当）月15,500円。成人には心身障害者福祉手当（区の制度）月15,500円（身障3級・愛の手帳4度は7,750円）。いずれも所得制限あり。",
+      "details": {
+        "seido_mei": "児童育成手当（障害手当）／心身障害者福祉手当（区の制度）",
+        "getsu_gaku": 15500,
+        "taisho": "障害手当：愛の手帳1〜3度程度、身体障害者手帳1・2級程度、脳性マヒ・進行性筋萎縮症の20歳未満の心身障害児を扶養している方。心身障害者福祉手当：身障1・2級／愛の手帳1〜3度／脳性麻痺・進行性筋萎縮症は月15,500円、身障3級／愛の手帳4度は月7,750円（児童育成手当（障害手当）の受給対象者は対象外）"
+      },
+      "source": {
+        "url": "https://www.city.sumida.lg.jp/kosodate_kyouiku/kosodate_site/teate_jyosei_shien/teate_zyosei/teate/jidouikuseiteate.html",
+        "quote": "障害手当は「20歳未満の心身障害児を扶養している方」が対象で「児童1人につき　月額15,500円」（愛の手帳1・2・3度程度、身体障害者手帳1級・2級程度、脳性マヒまたは進行性筋萎縮症）。心身障害者福祉手当（区の制度）は身体障害者手帳1〜2級・愛の手帳1〜3度・脳性麻痺又は進行性筋萎縮症が月額15,500円、身体障害者手帳3級・愛の手帳4度が月額7,750円。",
+        "page_title": "児童育成手当 - 墨田区（心身障害者福祉手当は https://www.city.sumida.lg.jp/kenko_fukushi/syougai/teate_nenkin_iryou/kuteate_seido.html ）"
+      },
+      "confidence": "high",
+      "note": "両手当とも所得制限あり。心身障害者福祉手当は児童育成手当（障害手当）受給対象者を対象外とする建付け。"
+    },
+    "hoiku_ukeire": {
+      "status": "found",
+      "summary": "集団保育での受け入れは要相談。医療的ケア対応の居宅訪問型保育事業（1対1の自宅保育）がありますが、人工呼吸器・気管切開のある子どもは対象外です。",
+      "details": {
+        "taisei": "認可保育所での集団保育の受け入れは個別相談。居宅訪問型保育事業（医療的ケア対応）は1歳から5歳児クラス（0歳児クラスは応相談）が対象で、経管栄養・経鼻栄養・胃ろう・腸ろう等の医療的ケアが必要な児童や集団保育が困難な重度心身障がい児に1対1の自宅保育を提供（運営：認定NPO法人フローレンス「障害児訪問保育アニー」）。人工呼吸器・気管切開・呼吸疾患のある子どもは対象外",
+        "madoguchi": "子ども施設課入園係 03-5608-6152"
+      },
+      "source": {
+        "url": "https://www.city.sumida.lg.jp/kosodate_kyouiku/kosodate_site/azukeru/hoikuen/ninka_hoiku/kyotakuhoumon.html",
+        "quote": "対象は「1歳から5歳児クラス（0歳児クラスは応相談）」で「経管栄養、経鼻栄養、胃ろう、腸ろう等」の医療的ケアが必要な児童等。「人工呼吸器、気管切開、呼吸疾患のあるお子さま、その他、事前に行う運営事業者との選考において、安全にお預かりすることが難しいと判断されたお子さまについては、お預かりできません。」",
+        "page_title": "居宅訪問型保育事業（医療的ケア対応） - 墨田区"
+      },
+      "confidence": "medium",
+      "note": "台東・江東のような区立園での医療的ケア実施（看護師配置）の公式案内は確認できず。ライフステージ支援一覧: https://www.city.sumida.lg.jp/kenko_fukushi/syougai/tetyou_soudan/iryoutekikea.html"
+    },
+    "coordinator": {
+      "status": "found",
+      "summary": "墨田区医療的ケア児等コーディネーターを配置（医療法人財団はるたか会に委託）。窓口は区役所3階の障害者基幹相談支援センターです。",
+      "details": {
+        "madoguchi": "墨田区障害者基幹相談支援センター（区役所3階3B）。「医療的ケア児等コーディネーターに相談」と伝える。電話・メール・面接・訪問で対応。医療法人財団はるたか会に業務委託",
+        "renraku": "03-5608-1596（月〜金 9時〜17時）／kikansoudan@city.sumida.lg.jp"
+      },
+      "source": {
+        "url": "https://www.city.sumida.lg.jp/kenko_fukushi/syougai/tetyou_soudan/ikeacoordinater.html",
+        "quote": "コーディネーターは「保健、医療、福祉、子育て、教育等の必要なサービスを総合的に調整」し、医療的ケア児とその家族をサポート。相談窓口は墨田区障害者基幹相談支援センター（電話 03-5608-1596）。",
+        "page_title": "墨田区医療的ケア児等コーディネーター - 墨田区"
+      },
+      "confidence": "high",
+      "note": "調査4区の中で唯一、区公式サイトにコーディネーター専用の案内ページがある。"
+    }
+  }
+}

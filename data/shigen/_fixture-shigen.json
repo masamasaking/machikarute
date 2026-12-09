@@ -1,0 +1,29 @@
+{
+  "tokyo-setagaya": {
+    "collected_at": "2026-06-01",
+    "counts": {
+      "jido_hattatsu": 45,
+      "hokago_day": 38,
+      "tanki_nyusho": 12,
+      "homon_kango": 60
+    },
+    "ikea_taio_flag": 8,
+    "sources": [
+      { "name": "障害福祉サービス等情報公表システム", "url": "https://www.kaigo-kensaku.mhlw.go.jp/" }
+    ],
+    "data_date": "2026-06-01"
+  },
+  "tokyo-meguro": {
+    "collected_at": "2026-06-01",
+    "counts": {
+      "jido_hattatsu": 22,
+      "hokago_day": 19,
+      "tanki_nyusho": null,
+      "homon_kango": 30
+    },
+    "sources": [
+      { "name": "障害福祉サービス等情報公表システム", "url": "https://www.kaigo-kensaku.mhlw.go.jp/" }
+    ],
+    "data_date": "2026-06-01"
+  }
+}

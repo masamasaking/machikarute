@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>議会ビュー — うちの街の公式記録を、読んでみませんか。｜マチカルテ</title>
+<meta name="description" content="自治体の議会記録から、医療的ケア児に関する記録を収録しています。収録した記録を、日付・会議名・原典つきで読めます。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="マチカルテ">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="議会ビュー — うちの街の公式記録を、読んでみませんか。｜マチカルテ">
+<meta property="og:description" content="自治体の議会記録から、医療的ケア児に関する記録を収録しています。収録した記録を、日付・会議名・原典つきで読めます。">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="gikai-view.css">
+</head>
+<body>
+
+<header class="nav-edge">
+  <a class="wordmark" href="index.html">マチカルテ</a>
+  <nav class="nav-links" aria-label="サイト内">
+    <a class="cta-outline" href="index.html">制度をくらべる</a>
+  </nav>
+</header>
+
+<main>
+  <!-- 画面1: 入口（P0-IA.md §1画面1 / SPEC-L3-POC.md §3） -->
+  <section class="gikai-hero">
+    <div class="gikai-hero__ask reveal" style="--i:0">
+      <h1 class="gikai-hero__title">うちの街の公式記録を、<br>読んでみませんか。</h1>
+      <p class="gikai-hero__lede">自治体の議会記録から、医療的ケア児に関する記録を収録しています。</p>
+
+      <form class="gikai-picker" id="gikai-picker" autocomplete="off">
+        <div class="picker__field">
+          <label for="gikai-sel">街を選ぶ</label>
+          <select id="gikai-sel" required></select>
+        </div>
+        <fieldset class="theme-cards" id="theme-cards">
+          <legend>知りたいことを選ぶ（任意）</legend>
+          <div class="theme-cards__grid">
+            <button type="button" class="theme-card" data-theme="hoiku" aria-pressed="false">保育園・幼稚園に行きたい</button>
+            <button type="button" class="theme-card" data-theme="gakko" aria-pressed="false">学校に看護師は来てくれる？</button>
+            <button type="button" class="theme-card" data-theme="saigai" aria-pressed="false">停電や災害が怖い</button>
+            <button type="button" class="theme-card" data-theme="respite" aria-pressed="false">預け先（レスパイト）が足りない</button>
+            <button type="button" class="theme-card" data-theme="ikou" aria-pressed="false">18歳からが不安</button>
+            <button type="button" class="theme-card" data-theme="soudan" aria-pressed="false">誰に相談すればいい？</button>
+          </div>
+        </fieldset>
+        <button type="submit" class="btn-compare" id="gikai-btn">記録を読む</button>
+      </form>
+      <p class="gikai-error" id="gikai-error" role="status" hidden>指定された街のデータが見つかりません。街を選びなおしてください。</p>
+    </div>
+  </section>
+
+  <!-- 画面2: 公式記録を読む（SPEC-L3-POC.md §5.1 の順序に従う） -->
+  <section class="record-view" id="record-view" hidden>
+    <div class="record-view__head">
+      <p class="record-view__back"><a href="gikai.html">← 別の街・問いを選びなおす</a></p>
+      <!-- 1. 自治体名と生活課題 -->
+      <h2 class="record-view__title" id="record-title" tabindex="-1"></h2>
+      <!-- 2. 範囲説明 -->
+      <p class="record-view__scope">この画面は、議会の公式記録として収録した内容を示します。</p>
+    </div>
+
+    <!-- 3. 該当する記録一覧（新しい順） -->
+    <section class="theme-block" id="record-list-section">
+      <h3 class="theme-block__title">収録した記録</h3>
+      <p class="theme-block__note" id="record-list-note" hidden></p>
+      <div class="theme-block__body" id="record-list"></div>
+    </section>
+
+    <!-- 4. 収録範囲カード（SPEC-L3-POC.md §5.2。収録件数はこのカード内だけに置く） -->
+    <section class="theme-block" id="shuroku-section">
+      <h3 class="theme-block__title">この街の記録について</h3>
+      <dl class="shuroku-card" id="shuroku-card"></dl>
+      <p class="shuroku-card__note">※収録した記録は、確認できた内容から選んだ一部です。全ての質疑ではありません。</p>
+    </section>
+
+    <!-- 5. 固定注記（SPEC-L3-POC.md §5.3。生成文ではなく全自治体共通の固定文） -->
+    <section class="theme-block" id="fixed-notes-section">
+      <ul class="fixed-notes">
+        <li>収録しているのは、公式会議録から確認できた記録の一部です。全ての質疑ではありません。</li>
+        <li>記録がないことは、議論がなかったことを意味しません。</li>
+        <li>議会での答弁は、実施や予算化を保証するものではありません。現在の運用は窓口でご確認ください。</li>
+      </ul>
+    </section>
+
+    <!-- 6. 並列の補助導線 -->
+    <section class="theme-block" id="theme-exit-section">
+      <h3 class="theme-block__title">次の一歩</h3>
+      <div class="exit-grid">
+        <button type="button" class="exit-card" id="exit-share">
+          <span class="exit-card__title">共有する</span>
+          <span class="exit-card__body">この画面のURLを家族・支援者にコピーできます。</span>
+          <span class="exit-card__result" id="exit-share-result" role="status" hidden></span>
+        </button>
+        <div class="exit-card exit-card--static" id="exit-soudan">
+          <h4 class="exit-card__title">相談窓口に聞いてみる</h4>
+          <div class="exit-card__body" id="exit-soudan-body"></div>
+        </div>
+        <a class="exit-card" href="index.html">
+          <h4 class="exit-card__title">制度をくらべる</h4>
+          <p class="exit-card__body">制度カルテで、他の街と見くらべられます。</p>
+        </a>
+        <button type="button" class="exit-card" id="exit-wait">
+          <span class="exit-card__title">今は何もしない（様子を見る）</span>
+          <span class="exit-card__body" id="exit-wait-body">それも、ひとつの選び方です。</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- 国の背景（kokkai milestones。数値・グラフは持たない） -->
+    <section class="theme-block" id="theme-kokkai-section" hidden>
+      <h3 class="theme-block__title">国の背景</h3>
+      <div class="kokkai-timeline" id="theme-kokkai-list"></div>
+    </section>
+  </section>
+</main>
+
+<footer class="foot-letter">
+  <p class="foot-letter__close">議論があること自体が、<br>すでに一歩だと思います。<br><span class="foot-letter__sign">— ALIFE</span></p>
+  <p class="foot-letter__ps">追伸 — 会議録の読み違いに気づいたら<a href="mailto:masaking925@gmail.com?subject=マチカルテ議会ビュー訂正報告">こちらから</a>教えてください。すぐ直します。</p>
+</footer>
+
+<script src="data.js" defer></script>
+<script src="gikai.js" defer></script>
+<script src="kokkai.js" defer></script>
+<script src="gikai-view.js" defer></script>
+</body>
+</html>

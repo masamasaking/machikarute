@@ -1,0 +1,136 @@
+{
+ "id": "miyagi-sendai",
+ "name": "仙台市",
+ "pref": "宮城県",
+ "collected_at": "2026-07-11",
+ "items": {
+  "kodomo_iryo": {
+   "status": "found",
+   "summary": "令和8年4月から通院・入院とも18歳年度末まで対象を拡大し、一部負担金も廃止（自己負担なし）。所得制限の記載なし。",
+   "details": {
+    "tsuin_made": "18歳年度末",
+    "nyuin_made": "18歳年度末",
+    "shotoku_seigen": false,
+    "shotoku_seigen_kisai_nashi": true,
+    "jiko_futan": "なし（令和8年4月1日から利用者一部負担金を廃止）"
+   },
+   "source": {
+    "url": "https://www.city.sendai.jp/kate/kurashi/kenkotofukushi/kosodate/teate/jose.html",
+    "quote": "令和8年4月1日から、対象年齢を15歳到達年度末（中学3年生）から18歳到達年度末（高校3年生）までに引き上げ、あわせて、利用者一部負担金を撤廃しました。／対象：仙台市に住んでいる方、18歳になる年度の3月末までの方、勤務先の健康保険（各種社会保険、国保組合等）または仙台市国民健康保険に加入している方",
+    "page_title": "こども医療費助成｜仙台市"
+   },
+   "confidence": "high",
+   "note": "現行ページに所得制限・支給停止の記載なし。「所得制限なし」の明記ではないため kisai_nashi フラグを付与。"
+  },
+  "judo_iryo": {
+   "status": "found",
+   "summary": "身障1・2級、3級（内部障害）、療育A、精神1級等が対象。所得制限あり。保険診療自己負担分の全額または3分の2を助成（償還払い）。",
+   "details": {
+    "taisho": "身体障害者手帳1級・2級、身体障害者手帳3級（心臓・じん臓・呼吸器等の内部機能障害）、療育手帳A、精神障害者保健福祉手帳1級",
+    "shotoku_seigen": true,
+    "jiko_futan": "保険診療による自己負担相当額の全額または3分の2を助成（対象区分により異なる）。後日口座振込の償還払い"
+   },
+   "source": {
+    "url": "https://www.city.sendai.jp/servicekanri/kurashi/kenkotofukushi/shogai/iryoshien/kyufu/jose.html",
+    "quote": "身体障害者手帳1級、2級をお持ちの方／身体障害者手帳3級をお持ちの方（心臓、じん臓、呼吸器等の機能に障害のある方）／療育手帳Aをお持ちの方／精神障害者保健福祉手帳1級をお持ちの方（対象）。所得制限あり：障害者が20歳以上の場合、障害者本人の限度額は令和7年10月1日～3,661,000円（扶養親族0人の場合）",
+    "page_title": "心身障害者医療費助成｜仙台市"
+   },
+   "confidence": "medium",
+   "note": "宮城県の障害者医療費助成を基に仙台市が実施。助成率（全額/3分の2）の適用区分の詳細は要確認。"
+  },
+  "kyuin_ki": {
+   "status": "found",
+   "summary": "吸引器は基準額59,100円で給付対象（耐用年数5年）。",
+   "details": {
+    "kijun_gaku": 59100,
+    "taisho": "身体障害児者の手帳の障害種別・等級が呼吸器機能障害3級以上、又は同程度の障害があり、必要と認められる者"
+   },
+   "source": {
+    "url": "https://www.city.sendai.jp/shogai-kikaku/kurashi/kenkotofukushi/shogai/shien/shiencenter/nisseigu_kijungakuichiran.html",
+    "quote": "吸引器（種目3-3）基準額：59,100円　対象者：身体障害児者の手帳の障害種別・等級が呼吸器機能障害3級以上、又は同程度の障害があり、必要と認められる者　耐用年数：5年",
+    "page_title": "日常生活用具種目・基準額等一覧の読み上げ｜仙台市"
+   },
+   "confidence": "high"
+  },
+  "pulse_oximeter": {
+   "status": "found",
+   "summary": "パルスオキシメーターは基準額9,900円（難病患者等で特殊な受信部・モニタリングが必要な場合は154,000円）で給付対象。",
+   "details": {
+    "kijun_gaku": 9900,
+    "kijun_gaku_kubun": {
+     "通常": 9900,
+     "難病患者等で特殊な受信部分又はモニタリングが必要な場合": 154000
+    },
+    "taisho": "呼吸器機能障害又は心臓機能障害で人工呼吸器使用もしくは在宅酸素療法中の者、労作時SPO2が90%以下になることがあり医学的管理が必要な者等"
+   },
+   "source": {
+    "url": "https://www.city.sendai.jp/shogai-kikaku/kurashi/kenkotofukushi/shogai/shien/shiencenter/nisseigu_kijungakuichiran.html",
+    "quote": "動脈血中酸素飽和度測定器（パルスオキシメーター）（種目3-6）基準額：9,900円　ただし、難病患者等で特殊な受信部分又はモニタリングが必要な場合　154,000円　耐用年数：6年",
+    "page_title": "日常生活用具種目・基準額等一覧の読み上げ｜仙台市"
+   },
+   "confidence": "high",
+   "note": "通常区分の基準額9,900円は他政令市（札幌42,000円等）と比べ大幅に低い点に注意。"
+  },
+  "hijo_dengen": {
+   "status": "found",
+   "summary": "人工呼吸器・酸素濃縮器・電気式たん吸引器の在宅使用者向けに、非常用外部電源の購入費を補助（基準額75,000円・自己負担1割、非課税世帯は0円）。",
+   "details": {
+    "kijun_gaku": 75000,
+    "seido_mei": "在宅人工呼吸器等使用者非常用外部電源購入費補助金",
+    "note": "対象者（18歳以上）又は同一世帯の配偶者の市町村民税所得割額46万円以上の方は除く。令和7年度分の受付は終了と公式ページに記載（2026-07時点）。"
+   },
+   "source": {
+    "url": "https://www.city.sendai.jp/shogai-nanbyo/kurashi/kenkotofukushi/shien/hijyouyougaibudengen.html",
+    "quote": "補助基準額は75,000円です。／非常用外部電源の購入に要する費用の1割（※）を負担いただきます。／対象となる方：仙台市の住民基本台帳に記録されており、災害時個別計画（パーソナルプラン等）を作成している方",
+    "page_title": "在宅人工呼吸器等使用者非常用外部電源購入費補助金｜仙台市"
+   },
+   "confidence": "high",
+   "note": "災害時個別計画（パーソナルプラン等）の作成が申請要件。市町村民税非課税世帯・生活保護世帯は基準額内なら自己負担0円。"
+  },
+  "dokuji_teate": {
+   "status": "unconfirmed",
+   "summary": "手当一覧ページには国制度（特別障害者手当・障害児福祉手当・特別児童扶養手当）が中心。市独自の障害児向け現金手当は確認できなかった（外国人重度障害者等福祉手当を除く）。",
+   "details": {
+    "seido_mei": null,
+    "getsu_gaku": null,
+    "taisho": null
+   },
+   "source": {
+    "url": "https://www.city.sendai.jp/kurashi/kenkotofukushi/shogai/nenkin/teate/index.html",
+    "quote": "特別障害給付金／特別障害者手当／障害児福祉手当／外国人重度障害者等福祉手当／特別児童扶養手当／通院介護費用支給／在宅酸素療法者酸素濃縮器等利用助成（掲載一覧）",
+    "page_title": "手当・助成など｜仙台市"
+   },
+   "confidence": "medium",
+   "note": "一覧に国制度以外の一般向け独自現金手当の記載なし。無年金外国人向けの「外国人重度障害者等福祉手当」は存在するが、医療的ケア児家庭一般向けの上乗せ手当ではない。"
+  },
+  "hoiku_ukeire": {
+   "status": "found",
+   "summary": "特別支援保育（プラス支援保育）の枠組みで、認可保育所等での医療的ケア児の保育を実施。詳細は市の利用案内PDFに記載。",
+   "details": {
+    "taisei": "特別支援保育（プラス支援保育）の中で医療的ケアが必要な子どもの保育を実施。詳細（対象ケア種別・年齢・受け入れ施設）は「特別支援保育（プラス支援保育）医療的ケアの利用に関するご案内」（PDF）に記載。仙台市特別支援保育審議委員会で集団保育可否を審査する仕組み。",
+    "madoguchi": "各区役所保育給付課、こども若者局運営支援課"
+   },
+   "source": {
+    "url": "https://www.city.sendai.jp/une/kurashi/kenkotofukushi/kosodate/shogai/hoiku/ikea.html",
+    "quote": "仙台市では、特別支援保育（プラス支援保育）の中で、医療的ケアが必要なお子さんの保育を実施しています",
+    "page_title": "【医療的ケア】特別支援保育（プラス支援保育）｜仙台市"
+   },
+   "confidence": "medium",
+   "note": "受け入れ要件（原則3歳以上等）や看護師配置の詳細は案内PDF側にあり本ページには明記なし。支援団体から受け入れ要件緩和の要望が出ている（2025年報道）。"
+  },
+  "coordinator": {
+   "status": "found",
+   "summary": "医療的ケア児等コーディネーターの案内ページあり。相談窓口は仙台市発達相談支援センター（アーチル）。",
+   "details": {
+    "madoguchi": "仙台市発達相談支援センター（アーチル。北部：泉区泉中央2-24-1／南部：太白区長町南3-1-30）。県の「宮城県医療的ケア児等相談支援センター ちるふぁ」も併記",
+    "renraku": "北部発達相談支援センター 電話022-375-0110 ファクス022-375-0142"
+   },
+   "source": {
+    "url": "https://www.city.sendai.jp/kikakusomu/kurashi/kenkotofukushi/shogai/shien/shiencenter/sodanshien/sodan/sejin/iryo.html",
+    "quote": "医療的ケア児等に関する専門的な知識を持ち、お子さまの生活と育ちを総合的に考えながら、お子さまに合った福祉等のサービス利用について（検討する）",
+    "page_title": "医療的ケア・医療的ケア児等コーディネーター｜仙台市"
+   },
+   "confidence": "high"
+  }
+ }
+}

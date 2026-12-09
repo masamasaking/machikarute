@@ -1,0 +1,411 @@
+{
+ "aichi-nagoya": {
+  "name": "名古屋市",
+  "pref": "愛知県",
+  "family": "ssp",
+  "probe": "auto",
+  "tenant": "nagoya",
+  "tenant_id": 207,
+  "note": "tenant_idはトップページ配下 js/tenant.js の dnp.params.tenant_id を実取得して特定(2026-07-11)"
+ },
+ "chiba-chiba": {
+  "name": "千葉市",
+  "pref": "千葉県",
+  "family": "dbsr",
+  "probe": "auto",
+  "base": "https://www.city.chiba.chiba.dbsr.jp",
+  "note": "?Template=list&Phrase[]=キーワード のGET。ヒット文言は「N文書(M発言)が該当/がヒットしています」「選択した文書は…」「ヒット件数：文書数N」等サイトごとに異なるため複数パターンでマッチ(2026-07-11実測)"
+ },
+ "fukuoka-fukuoka": {
+  "name": "福岡市",
+  "pref": "福岡県",
+  "family": "dbsr",
+  "probe": "auto",
+  "base": "https://www.city.fukuoka.fukuoka.dbsr.jp/index.php/4550520",
+  "note": "?Template=list&Phrase[]=キーワード のGET。ヒット文言は「N文書(M発言)が該当/がヒットしています」「選択した文書は…」「ヒット件数：文書数N」等サイトごとに異なるため複数パターンでマッチ(2026-07-11実測)"
+ },
+ "fukuoka-kitakyushu": {
+  "name": "北九州市",
+  "pref": "福岡県",
+  "family": "ssp",
+  "probe": "auto",
+  "tenant": "kitakyushu",
+  "tenant_id": 528,
+  "note": "tenant_idはトップページ配下 js/tenant.js の dnp.params.tenant_id を実取得して特定(2026-07-11)"
+ },
+ "hiroshima-hiroshima": {
+  "name": "広島市",
+  "pref": "広島県",
+  "family": "voiweb",
+  "probe": "auto",
+  "base": "https://hiroshima.gijiroku.com/voices/cgi/voiweb.exe",
+  "note": "ACT=100(日程一覧)をFBKEY1にShift_JISキーワードを載せてGET。パスの大文字小文字・voices二重化等はサイトごとの実クセを実測確定(2026-07-11)"
+ },
+ "hokkaido-sapporo": {
+  "name": "札幌市",
+  "pref": "北海道",
+  "family": "voiweb",
+  "probe": "auto",
+  "base": "https://sapporo.gijiroku.com/voices/cgi/voiweb.exe",
+  "note": "ACT=100(日程一覧)をFBKEY1にShift_JISキーワードを載せてGET。パスの大文字小文字・voices二重化等はサイトごとの実クセを実測確定(2026-07-11)"
+ },
+ "hyogo-kobe": {
+  "name": "神戸市",
+  "pref": "兵庫県",
+  "family": "dbsr",
+  "probe": "auto",
+  "base": "https://www.city.kobe.hyogo.dbsr.jp",
+  "note": "?Template=list&Phrase[]=キーワード のGET。ヒット文言は「N文書(M発言)が該当/がヒットしています」「選択した文書は…」「ヒット件数：文書数N」等サイトごとに異なるため複数パターンでマッチ(2026-07-11実測)"
+ },
+ "kanagawa-kawasaki": {
+  "name": "川崎市",
+  "pref": "神奈川県",
+  "family": "voiweb",
+  "probe": "auto",
+  "base": "https://www13.gijiroku.com/kawasaki_council/cgi/voiweb.exe",
+  "note": "ACT=100(日程一覧)をFBKEY1にShift_JISキーワードを載せてGET。パスの大文字小文字・voices二重化等はサイトごとの実クセを実測確定(2026-07-11)"
+ },
+ "kanagawa-sagamihara": {
+  "name": "相模原市",
+  "pref": "神奈川県",
+  "family": "ssp",
+  "probe": "auto",
+  "tenant": "sagamihara",
+  "tenant_id": 400,
+  "note": "tenant_idはトップページ配下 js/tenant.js の dnp.params.tenant_id を実取得して特定(2026-07-11)"
+ },
+ "kanagawa-yokohama": {
+  "name": "横浜市",
+  "pref": "神奈川県",
+  "family": "ssp",
+  "probe": "auto",
+  "tenant": "yokohama",
+  "tenant_id": 20,
+  "note": "tenant_idはトップページ配下 js/tenant.js の dnp.params.tenant_id を実取得して特定(2026-07-11)"
+ },
+ "kumamoto-kumamoto": {
+  "name": "熊本市",
+  "pref": "熊本県",
+  "family": "voiweb",
+  "probe": "auto",
+  "base": "https://kumamoto.gijiroku.com/voices/cgi/voiweb.exe",
+  "note": "ACT=100(日程一覧)をFBKEY1にShift_JISキーワードを載せてGET。パスの大文字小文字・voices二重化等はサイトごとの実クセを実測確定(2026-07-11)"
+ },
+ "kyoto-kyoto": {
+  "name": "京都市",
+  "pref": "京都府",
+  "family": "ssp",
+  "probe": "auto",
+  "tenant": "kyoto",
+  "tenant_id": 355,
+  "note": "tenant_idはトップページ配下 js/tenant.js の dnp.params.tenant_id を実取得して特定(2026-07-11)"
+ },
+ "miyagi-sendai": {
+  "name": "仙台市",
+  "pref": "宮城県",
+  "family": "dbsr",
+  "probe": "auto",
+  "base": "https://www.city.sendai.miyagi.dbsr.jp/index.php/5192227",
+  "note": "?Template=list&Phrase[]=キーワード のGET。ヒット文言は「N文書(M発言)が該当/がヒットしています」「選択した文書は…」「ヒット件数：文書数N」等サイトごとに異なるため複数パターンでマッチ(2026-07-11実測)"
+ },
+ "niigata-niigata": {
+  "name": "新潟市",
+  "pref": "新潟県",
+  "family": "niigata_shitsumon",
+  "probe": "auto",
+  "base": "https://www06.gijiroku.com/niigata/g08_Shitsumon.asp",
+  "note": "kword1にShift_JISキーワードを載せてGET。結果ページの「登録件数 N 件」を抽出(2026-07-11実測)"
+ },
+ "okayama-okayama": {
+  "name": "岡山市",
+  "pref": "岡山県",
+  "family": "ssp",
+  "probe": "auto",
+  "tenant": "okayama",
+  "tenant_id": 359,
+  "note": "tenant_idはトップページ配下 js/tenant.js の dnp.params.tenant_id を実取得して特定(2026-07-11)"
+ },
+ "osaka-osaka": {
+  "name": "大阪市",
+  "pref": "大阪府",
+  "family": "ssp",
+  "probe": "auto",
+  "tenant": "cityosaka",
+  "tenant_id": 357,
+  "note": "tenant_idはトップページ配下 js/tenant.js の dnp.params.tenant_id を実取得して特定(2026-07-11)"
+ },
+ "osaka-sakai": {
+  "name": "堺市",
+  "pref": "大阪府",
+  "family": "voiweb",
+  "probe": "auto",
+  "base": "https://www12.gijiroku.com/sakai/cgi/voiweb.exe",
+  "note": "ACT=100(日程一覧)をFBKEY1にShift_JISキーワードを載せてGET。パスの大文字小文字・voices二重化等はサイトごとの実クセを実測確定(2026-07-11)"
+ },
+ "saitama-saitama": {
+  "name": "さいたま市",
+  "pref": "埼玉県",
+  "family": "ssp",
+  "probe": "auto",
+  "tenant": "saitama",
+  "tenant_id": 134,
+  "note": "tenant_idはトップページ配下 js/tenant.js の dnp.params.tenant_id を実取得して特定(2026-07-11)"
+ },
+ "shizuoka-hamamatsu": {
+  "name": "浜松市",
+  "pref": "静岡県",
+  "family": "ssp",
+  "probe": "auto",
+  "tenant": "hamamatsu",
+  "tenant_id": 405,
+  "note": "tenant_idはトップページ配下 js/tenant.js の dnp.params.tenant_id を実取得して特定(2026-07-11)"
+ },
+ "shizuoka-shizuoka": {
+  "name": "静岡市",
+  "pref": "静岡県",
+  "family": "dbsr",
+  "probe": "auto",
+  "base": "https://www.city.shizuoka.shizuoka.dbsr.jp/index.php/8996519",
+  "note": "?Template=list&Phrase[]=キーワード のGET。ヒット文言は「N文書(M発言)が該当/がヒットしています」「選択した文書は…」「ヒット件数：文書数N」等サイトごとに異なるため複数パターンでマッチ(2026-07-11実測)"
+ },
+ "tokyo-adachi": {
+  "name": "足立区",
+  "pref": "東京都",
+  "family": "voiweb_token",
+  "probe": "manual",
+  "base": "https://www.gikai-adachi.jp/kaigiroku.asp",
+  "manual_reason": "kaigiroku.asp配下がai_webyomi_token(CSRFトークン)を要する2段階セッション方式で、単純GET/POSTでの機械照会が確認できなかった"
+ },
+ "tokyo-arakawa": {
+  "name": "荒川区",
+  "pref": "東京都",
+  "family": "ssp",
+  "probe": "auto",
+  "tenant": "arakawa",
+  "tenant_id": 577,
+  "note": "tenant_idはトップページ配下 js/tenant.js の dnp.params.tenant_id を実取得して特定(2026-07-11)"
+ },
+ "tokyo-bunkyo": {
+  "name": "文京区",
+  "pref": "東京都",
+  "family": "dbsr",
+  "probe": "auto",
+  "base": "https://www.city.bunkyo.tokyo.dbsr.jp",
+  "note": "?Template=list&Phrase[]=キーワード のGET。ヒット文言は「N文書(M発言)が該当/がヒットしています」「選択した文書は…」「ヒット件数：文書数N」等サイトごとに異なるため複数パターンでマッチ(2026-07-11実測)"
+ },
+ "tokyo-chiyoda": {
+  "name": "千代田区",
+  "pref": "東京都",
+  "family": "dbsr",
+  "probe": "manual",
+  "base": "https://city.chiyoda.tokyo.dbsr.jp",
+  "manual_reason": "dbsr系だがサーバー側が独自エラー画面(DB Search / code 1031)を返し実データに到達できない。TLS証明書のホスト名不一致もあり(2026-07-11実測で確認)"
+ },
+ "tokyo-chofu": {
+  "name": "調布市",
+  "pref": "東京都",
+  "family": "voiweb",
+  "probe": "auto",
+  "base": "https://chofucity.gijiroku.com/voices/CGI/voiweb.exe",
+  "note": "ACT=100(日程一覧)をFBKEY1にShift_JISキーワードを載せてGET。パスの大文字小文字・voices二重化等はサイトごとの実クセを実測確定(2026-07-11)／再収集で判明: 検索フォーム(ACT=100)はGETでなくPOST必須。Boolean AND検索は SSPLIT1=*+/!()- 形式が有効"
+ },
+ "tokyo-chuo": {
+  "name": "中央区",
+  "pref": "東京都",
+  "family": "custom_cgi",
+  "probe": "manual",
+  "base": "https://www.kugikai.city.chuo.lg.jp/kaigiroku/index.html",
+  "manual_reason": "index.cgiへの複雑なPOST(年度・会議体チェックボックス多数)が必要なカスタムシステムで、ヒット件数を機械抽出できる形を確認できなかった"
+ },
+ "tokyo-edogawa": {
+  "name": "江戸川区",
+  "pref": "東京都",
+  "family": "voiweb_token",
+  "probe": "manual",
+  "base": "https://www.gikai.city.edogawa.tokyo.jp/kaigiroku.asp",
+  "manual_reason": "足立区と同じ「ai_webyomi_token」方式のシステムで、単純GET/POSTでの機械照会が確認できなかった"
+ },
+ "tokyo-fuchu": {
+  "name": "府中市",
+  "pref": "東京都",
+  "family": "dbsr",
+  "probe": "auto",
+  "base": "https://www.city.fuchu.tokyo.dbsr.jp",
+  "note": "?Template=list&Phrase[]=キーワード のGET。ヒット文言は「N文書(M発言)が該当/がヒットしています」「選択した文書は…」「ヒット件数：文書数N」等サイトごとに異なるため複数パターンでマッチ(2026-07-11実測)"
+ },
+ "tokyo-hachioji": {
+  "name": "八王子市",
+  "pref": "東京都",
+  "family": "dbsr",
+  "probe": "auto",
+  "base": "https://www.city.hachioji.tokyo.dbsr.jp",
+  "note": "?Template=list&Phrase[]=キーワード のGET。ヒット文言は「N文書(M発言)が該当/がヒットしています」「選択した文書は…」「ヒット件数：文書数N」等サイトごとに異なるため複数パターンでマッチ(2026-07-11実測)"
+ },
+ "tokyo-itabashi": {
+  "name": "板橋区",
+  "pref": "東京都",
+  "family": "voiweb",
+  "probe": "auto",
+  "base": "http://itabashi.gijiroku.com/voices/cgi/voiweb.exe",
+  "note": "ACT=100(日程一覧)をFBKEY1にShift_JISキーワードを載せてGET。パスの大文字小文字・voices二重化等はサイトごとの実クセを実測確定(2026-07-11)"
+ },
+ "tokyo-katsushika": {
+  "name": "葛飾区",
+  "pref": "東京都",
+  "family": "sapphire",
+  "probe": "manual",
+  "base": "https://www.kensakusystem.jp/katsushika/sapphire.html",
+  "manual_reason": "kensakusystem.jp(サファイア系)。cgi-bin3/See.exe直叩きでのヒット件数取得を確認できなかった",
+  "note": "再収集(2026-07-12)でCGIチェーン解読済み: Search2.exe(POST,Shift_JIS)→ResultFrame.exe→r_TextFrame.exe/GetText3.exe。probe.mjsへの実装は未着手のためmanual維持"
+ },
+ "tokyo-kita": {
+  "name": "北区",
+  "pref": "東京都",
+  "family": "ssp",
+  "probe": "auto",
+  "tenant": "kita",
+  "tenant_id": 395,
+  "note": "tenant_idはトップページ配下 js/tenant.js の dnp.params.tenant_id を実取得して特定(2026-07-11)"
+ },
+ "tokyo-koto": {
+  "name": "江東区",
+  "pref": "東京都",
+  "family": "dbsr",
+  "probe": "auto",
+  "base": "https://www.city.koto.tokyo.dbsr.jp",
+  "note": "?Template=list&Phrase[]=キーワード のGET。ヒット文言は「N文書(M発言)が該当/がヒットしています」「選択した文書は…」「ヒット件数：文書数N」等サイトごとに異なるため複数パターンでマッチ(2026-07-11実測)"
+ },
+ "tokyo-machida": {
+  "name": "町田市",
+  "pref": "東京都",
+  "family": "voiweb",
+  "probe": "auto",
+  "base": "https://www.gikai-machida.jp/voices/cgi/voiweb.exe",
+  "note": "ACT=100(日程一覧)をFBKEY1にShift_JISキーワードを載せてGET。パスの大文字小文字・voices二重化等はサイトごとの実クセを実測確定(2026-07-11)"
+ },
+ "tokyo-meguro": {
+  "name": "目黒区",
+  "pref": "東京都",
+  "family": "sapphire",
+  "probe": "manual",
+  "base": "https://www.kensakusystem.jp/meguro/sapphire.html",
+  "manual_reason": "葛飾区と同じkensakusystem.jp(サファイア系)。ヒット件数取得を確認できなかった"
+ },
+ "tokyo-minato": {
+  "name": "港区",
+  "pref": "東京都",
+  "family": "voiweb",
+  "probe": "auto",
+  "base": "https://gikai2.city.minato.tokyo.jp/voices/cgi/voiweb.exe",
+  "note": "ACT=100(日程一覧)をFBKEY1にShift_JISキーワードを載せてGET。パスの大文字小文字・voices二重化等はサイトごとの実クセを実測確定(2026-07-11)"
+ },
+ "tokyo-mitaka": {
+  "name": "三鷹市",
+  "pref": "東京都",
+  "family": "dbsr",
+  "probe": "auto",
+  "base": "https://www.city.mitaka.tokyo.dbsr.jp/index.php/",
+  "note": "?Template=list&Phrase[]=キーワード のGET。ヒット文言は「N文書(M発言)が該当/がヒットしています」「選択した文書は…」「ヒット件数：文書数N」等サイトごとに異なるため複数パターンでマッチ(2026-07-11実測)"
+ },
+ "tokyo-musashino": {
+  "name": "武蔵野市",
+  "pref": "東京都",
+  "family": "dbsr",
+  "probe": "auto",
+  "base": "https://www.city.musashino.tokyo.dbsr.jp",
+  "note": "?Template=list&Phrase[]=キーワード のGET。ヒット文言は「N文書(M発言)が該当/がヒットしています」「選択した文書は…」「ヒット件数：文書数N」等サイトごとに異なるため複数パターンでマッチ(2026-07-11実測)"
+ },
+ "tokyo-nakano": {
+  "name": "中野区",
+  "pref": "東京都",
+  "family": "custom_cgi",
+  "probe": "manual",
+  "base": "https://kugikai-nakano.jp/search.html",
+  "manual_reason": "独自POSTフォーム(search.html)でヒット件数抽出の形を確認できなかった"
+ },
+ "tokyo-nerima": {
+  "name": "練馬区",
+  "pref": "東京都",
+  "family": "ssp",
+  "probe": "auto",
+  "tenant": "nerima",
+  "tenant_id": 367,
+  "note": "tenant_idはトップページ配下 js/tenant.js の dnp.params.tenant_id を実取得して特定(2026-07-11)"
+ },
+ "tokyo-ota": {
+  "name": "大田区",
+  "pref": "東京都",
+  "family": "voiweb",
+  "probe": "auto",
+  "base": "https://www.gikai-ota-tokyo.jp/ota/cgi/voiweb.exe",
+  "note": "ACT=100(日程一覧)をFBKEY1にShift_JISキーワードを載せてGET。パスの大文字小文字・voices二重化等はサイトごとの実クセを実測確定(2026-07-11)"
+ },
+ "tokyo-setagaya": {
+  "name": "世田谷区",
+  "pref": "東京都",
+  "family": "voiweb",
+  "probe": "auto",
+  "base": "https://kugi.city.setagaya.tokyo.jp/voices/cgi/voiweb.exe",
+  "note": "ACT=100(日程一覧)をFBKEY1にShift_JISキーワードを載せてGET。パスの大文字小文字・voices二重化等はサイトごとの実クセを実測確定(2026-07-11)"
+ },
+ "tokyo-shibuya": {
+  "name": "渋谷区",
+  "pref": "東京都",
+  "family": "ssp",
+  "probe": "auto",
+  "tenant": "shibuya",
+  "tenant_id": 394,
+  "note": "tenant_idはトップページ配下 js/tenant.js の dnp.params.tenant_id を実取得して特定(2026-07-11)"
+ },
+ "tokyo-shinagawa": {
+  "name": "品川区",
+  "pref": "東京都",
+  "family": "custom_cgi",
+  "probe": "manual",
+  "base": "https://kaigiroku.city.shinagawa.tokyo.jp/",
+  "manual_reason": "独自システム(Template=search-phrase系)。CSRFトークン(meta csrf-token)があり単純な機械照会で安定して件数が取れるか確認できなかった"
+ },
+ "tokyo-shinjuku": {
+  "name": "新宿区",
+  "pref": "東京都",
+  "family": "ssp",
+  "probe": "auto",
+  "tenant": "shinjuku",
+  "tenant_id": 211,
+  "note": "tenant_idはトップページ配下 js/tenant.js の dnp.params.tenant_id を実取得して特定(2026-07-11)"
+ },
+ "tokyo-suginami": {
+  "name": "杉並区",
+  "pref": "東京都",
+  "family": "voiweb",
+  "probe": "auto",
+  "base": "https://suginami.gijiroku.com/voices/voices/cgi/voiweb.exe",
+  "note": "ACT=100(日程一覧)をFBKEY1にShift_JISキーワードを載せてGET。パスの大文字小文字・voices二重化等はサイトごとの実クセを実測確定(2026-07-11)"
+ },
+ "tokyo-sumida": {
+  "name": "墨田区",
+  "pref": "東京都",
+  "family": "ssp",
+  "probe": "auto",
+  "tenant": "sumida",
+  "tenant_id": 396,
+  "note": "tenant_idはトップページ配下 js/tenant.js の dnp.params.tenant_id を実取得して特定(2026-07-11)"
+ },
+ "tokyo-taito": {
+  "name": "台東区",
+  "pref": "東京都",
+  "family": "voiweb",
+  "probe": "auto",
+  "base": "https://taito.gijiroku.com/voices/cgi/voiweb.exe",
+  "note": "ACT=100(日程一覧)をFBKEY1にShift_JISキーワードを載せてGET。パスの大文字小文字・voices二重化等はサイトごとの実クセを実測確定(2026-07-11)"
+ },
+ "tokyo-toshima": {
+  "name": "豊島区",
+  "pref": "東京都",
+  "family": "sapphire",
+  "probe": "manual",
+  "base": "https://www.kensakusystem.jp/toshima/",
+  "manual_reason": "葛飾区と同じkensakusystem.jp(サファイア系)。ヒット件数取得を確認できなかった",
+  "note": "再収集(2026-07-12)でCGIチェーン解読済み: Search2.exe(POST,Shift_JIS)→ResultFrame.exe→r_TextFrame.exe/GetText3.exe。probe.mjsへの実装は未着手のためmanual維持"
+ }
+}

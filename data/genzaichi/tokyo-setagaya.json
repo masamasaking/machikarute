@@ -1,0 +1,43 @@
+{
+  "id": "tokyo-setagaya",
+  "generated_at": "2026-07-12",
+  "guideline_version": "v1.2",
+  "themes": {
+    "hoiku": {
+      "kotae": {"status": "ichibu", "text": "区立保育園に医療的ケア児枠がありますが、各園定員は1名にとどまります。"},
+      "wakatta": [
+        {"text": "区立指定保育園に医療的ケア児枠があり、居宅訪問型保育事業でも受け入れています", "source_ref": "l1:hoiku_ukeire"},
+        {"text": "区立保育園5園での医療的ケア児受け入れは、各園定員1名です", "source_ref": "l3:2024-09-18|令和6年第3回区議会定例会 一般質問"},
+        {"text": "受け入れ枠の拡充について、区は検討すると答弁しました", "source_ref": "l3:2024-09-18|令和6年第3回区議会定例会 一般質問"}
+      ]
+    },
+    "gakko": {
+      "kotae": {"status": "kentou", "text": "区は看護師配置による通学支援の実施体制整備を検討しています。"},
+      "wakatta": [
+        {"text": "区は令和5年度中に学校医療的ケアの実施ガイドライン策定を検討していました", "source_ref": "l3:2023-06-15|令和5年第2回区議会定例会 一般質問"},
+        {"text": "看護師配置は付き添いなしでの通学を目指すものです", "source_ref": "l3:2023-06-15|令和5年第2回区議会定例会 一般質問"},
+        {"text": "教育総合センター長は、ガイドラインの周知徹底と実施体制の確立に努めると答弁しました", "source_ref": "l3:2024-02-20|令和6年第1回区議会定例会 代表質問"},
+        {"text": "看護師配置がいつから始まるかは、この記録では示されていません", "source_ref": "l3:2023-06-15|令和5年第2回区議会定例会 一般質問"}
+      ]
+    },
+    "respite": {"kotae": {"status": "fumei", "text": "この街の記録からは、まだはっきり分かりません"}, "wakatta": []},
+    "saigai": {
+      "kotae": {"status": "aru", "text": "区は人工呼吸器使用者向けにポータブル電源を無料で配付しています。"},
+      "wakatta": [
+        {"text": "人工呼吸器などを使う医療的ケア児者にポータブル電源やインバーター装置を無料で配付しています", "source_ref": "l1:hijo_dengen"},
+        {"text": "電気式たん吸引器の基準額は52,000円です", "source_ref": "l1:kyuin_ki"},
+        {"text": "パルスオキシメーターの基準額は9,980円です", "source_ref": "l1:pulse_oximeter"},
+        {"text": "常時モニタリングが必要な場合は157,500円です", "source_ref": "l1:pulse_oximeter"}
+      ]
+    },
+    "soudan": {
+      "kotae": {"status": "aru", "text": "区に医療的ケア相談支援センターHi・na・taがあります。"},
+      "wakatta": [
+        {"text": "医療的ケア相談支援センターHi・na・taでは相談支援専門員やコーディネーターが対応します", "source_ref": "l1:coordinator"},
+        {"text": "電話は平日午前8時30分から午後5時まで受け付けています", "source_ref": "l1:coordinator"},
+        {"text": "FAXは24時間受付です", "source_ref": "l1:coordinator"}
+      ]
+    },
+    "ikou": {"kotae": {"status": "fumei", "text": "この街の記録からは、まだはっきり分かりません"}, "wakatta": []}
+  }
+}

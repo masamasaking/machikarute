@@ -1,0 +1,66 @@
+{
+  "id": "tokyo-minato",
+  "name": "港区",
+  "pref": "東京都",
+  "collected_at": "2026-07-12",
+  "status": "found",
+  "kensaku_system": "https://gikai2.city.minato.tokyo.jp/voices/g07v_search.asp",
+  "period": "2023-2026",
+  "themes": [
+    "医療的ケア児の保育（元麻布保育園の運営継続性）",
+    "レスパイト（一時預かり・ショートステイ）",
+    "医療的ケア児等コーディネーター",
+    "医療的ケア児の相談支援体制"
+  ],
+  "topics": [
+    {
+      "date": "2025-06-20",
+      "kaigi": "保健福祉常任委員会",
+      "gist": "区が芝五丁目の民間ビルに、重症心身障害児（医療的ケアを受ける方を含む）向け放課後等デイサービスと、2歳からの医療的ケア児を含む一時預かり事業を一体整備する補正予算案を報告。委員から、施設内での医療的ケア児と障害児・健常児の共存や、元麻布保育園のノウハウ共有、区の関与の在り方について質疑があった。区は巡回指導などを通じ運営に関与すると答弁。令和8年4月開設予定。",
+      "quote": "対象は…重症心身障害児で、医療的ケアを受けている方にも対応します",
+      "speaker_role": "行政答弁",
+      "source_url": "https://gikai2.city.minato.tokyo.jp/voices/cgi/voiweb.exe?ACT=200&KENSAKU=1&SORT=0&KTYP=1,2,3,0&FBKEY1=%88%E3%97%C3%93I%83P%83A%8E%99&FBMODE1=SYNONYM&FBMODE2=SYNONYM&FBMODE3=SYNONYM&FBMODE4=SYNONYM&KGTP=1,2,3&TITL_SUBT=%97%DF%98a7%94N6%8C%8E20%93%FA%95%DB%8C%92%95%9F%8E%83%8F%ED%94C%88%CF%88%F5%89%EF%81%7C06%8C%8E20%93%FA&KGNO=9189&FINO=10613&HUID=732890"
+    },
+    {
+      "date": "2024-12-02",
+      "kaigi": "保健福祉常任委員会",
+      "gist": "医療的ケア児・障害児の集団保育を行う元麻布保育園（区立、指定管理）の新たな指定管理者候補として、芳美会・おれんじハウス保育園共同事業体が選定された旨を区が報告。委員は共同事業体としての一体運営や、医療的ケア児と他児が共に過ごす保育の質をどう担保するか質疑し、区は巡回指導などで関与すると答弁した。",
+      "quote": "医療的ケア児・障害児の受入れ実績が豊富で、マニュアルが充実",
+      "speaker_role": "行政答弁",
+      "source_url": "https://gikai2.city.minato.tokyo.jp/voices/cgi/voiweb.exe?ACT=200&KENSAKU=1&SORT=0&KTYP=1,2,3,0&FBKEY1=%88%E3%97%C3%93I%83P%83A%8E%99&FBMODE1=SYNONYM&FBMODE2=SYNONYM&FBMODE3=SYNONYM&FBMODE4=SYNONYM&KGTP=1,2,3&TITL_SUBT=%97%DF%98a6%94N12%8C%8E2%93%FA%95%DB%8C%92%95%9F%8E%83%8F%ED%94C%88%CF%88%F5%89%EF%81%7C12%8C%8E02%93%FA&KGNO=9106&FINO=10509&HUID=725464"
+    },
+    {
+      "date": "2024-07-17",
+      "kaigi": "令和6年第2回定例会 一般質問",
+      "gist": "榎本あゆみ議員が、医療的ケア児・障がい児の集団保育を担う元麻布保育園で開設以来職員の大量離職が続き、区が指定管理者の指定取消しに至った経緯を指摘し、指定管理者制度の見直しを質した。区長は、施設長を原則変更しないことや改善措置に従わない場合の指定取消し規定を公募要項に盛り込むなど制度見直しを進めると答弁した。",
+      "quote": "指定を取り消すことができることを公募要項に規定するなど…見直しを進めて",
+      "speaker_role": "行政答弁",
+      "source_url": "https://gikai2.city.minato.tokyo.jp/voices/cgi/voiweb.exe?ACT=200&KENSAKU=1&SORT=0&KTYP=1,2,3,0&FBKEY1=%88%E3%97%C3%93I%83P%83A%8E%99&FBMODE1=SYNONYM&FBMODE2=SYNONYM&FBMODE3=SYNONYM&FBMODE4=SYNONYM&KGTP=1,2,3&TITL_SUBT=%97%DF%98a6%94N%91%E62%89%F1%92%E8%97%E1%89%EF%81%7C07%8C%8E17%93%FA-09%8D%86&KGNO=9036&FINO=10413&HUID=718819"
+    },
+    {
+      "date": "2024-07-17",
+      "kaigi": "令和6年第2回定例会 一般質問",
+      "gist": "丸山たかのり議員が、医療的ケア児を出産した家族が退院後の支援先を見通せず孤立しがちだとして、退院前からの伴走型相談支援と医療的ケア児等コーディネーターの活用強化を求めた。区長は本年2月に設置した「医療的ケア児・者部会」で、コーディネーターの確保・育成や退院から在宅生活までの相談支援体制構築を来年度実施に向け検討中と答弁した。",
+      "quote": "医療的ケア児・者部会を設置し…相談支援体制の構築…検討を進めて",
+      "speaker_role": "行政答弁",
+      "source_url": "https://gikai2.city.minato.tokyo.jp/voices/cgi/voiweb.exe?ACT=200&KENSAKU=1&SORT=0&KTYP=1,2,3,0&FBKEY1=%88%E3%97%C3%93I%83P%83A%8E%99&FBMODE1=SYNONYM&FBMODE2=SYNONYM&FBMODE3=SYNONYM&FBMODE4=SYNONYM&KGTP=1,2,3&TITL_SUBT=%97%DF%98a6%94N%91%E62%89%F1%92%E8%97%E1%89%EF%81%7C07%8C%8E17%93%FA-09%8D%86&KGNO=9036&FINO=10413&HUID=718819"
+    },
+    {
+      "date": "2023-02-15",
+      "kaigi": "令和5年第1回定例会 一般質問",
+      "gist": "熊田ちづ子議員が、元麻布保育園に関する請願を機に浮かび上がった課題を踏まえ、世田谷区の「医療的ケア相談支援センター」を例に、港区でも医療的ケア児家庭専用の相談窓口の設置を提案。区長は、既存の各地区総合支所「福祉総合窓口」が同等の役割を担っているとし、その周知強化で対応する考えを示した。",
+      "quote": "福祉総合窓口が御指摘のセンターと同等の役割を果たすこと",
+      "speaker_role": "行政答弁",
+      "source_url": "https://gikai2.city.minato.tokyo.jp/voices/cgi/voiweb.exe?ACT=200&KENSAKU=1&SORT=0&KTYP=1,2,3,0&FBKEY1=%88%E3%97%C3%93I%83P%83A%8E%99&FBMODE1=SYNONYM&FBMODE2=SYNONYM&FBMODE3=SYNONYM&FBMODE4=SYNONYM&KGTP=1,2,3&TITL_SUBT=%97%DF%98a5%94N%91%E61%89%F1%92%E8%97%E1%89%EF%81%7C02%8C%8E15%93%FA-03%8D%86&KGNO=8794&FINO=10114&HUID=695573"
+    },
+    {
+      "date": "2023-02-28",
+      "kaigi": "令和5年度予算特別委員会",
+      "gist": "近藤まさ子委員が、医療的ケア児も利用できる他区のショートステイ事例を挙げ、港区での整備を要望したほか、在宅レスパイト事業（看護師派遣）の利用時間拡充を求めた。区は令和2年度に対象を手帳非所持の医療的ケア児にも拡大済みとし、利用実態を把握しながら拡充を検討すると答弁。医療的ケア児コーディネーターの認知度・連携不足も課題として挙げられた。",
+      "quote": "医療的ケアが必要な児童にも拡大しており…利用時間拡充について検討",
+      "speaker_role": "行政答弁",
+      "source_url": "https://gikai2.city.minato.tokyo.jp/voices/cgi/voiweb.exe?ACT=200&KENSAKU=1&SORT=0&KTYP=1,2,3,0&FBKEY1=%88%E3%97%C3%93I%83P%83A%8E%99&FBMODE1=SYNONYM&FBMODE2=SYNONYM&FBMODE3=SYNONYM&FBMODE4=SYNONYM&KGTP=1,2,3&TITL_SUBT=%97%DF%98a5%94N%93x%97%5C%8EZ%93%C1%95%CA%88%CF%88%F5%89%EF%81%7C02%8C%8E28%93%FA&KGNO=8797&FINO=10129&HUID=697000"
+    }
+  ],
+  "soukatsu": "港区議会では、医療的ケア児・障害児の集団保育を担う区立「元麻布保育園」の運営安定性（指定管理者の離職問題と取消し・再選定）が2023〜2024年にかけて繰り返し論点となった。あわせて、在宅レスパイトや一時預かり・放課後等デイサービスの拡充、医療的ケア児等コーディネーターの活用、退院前からの相談支援体制の整備が、複数の会派・委員会で継続的に取り上げられている。2025年には新たな民間施設によるレスパイト機能拡充が具体化するなど、施策は年を追って進展している。"
+}
