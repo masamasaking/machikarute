@@ -4193,7 +4193,7 @@ window.MACHIKARUTE_DATA = [
   "id": "tokyo-itabashi",
   "name": "板橋区",
   "pref": "東京都",
-  "collected_at": "2026-07-11",
+  "collected_at": "2026-12-23",
   "items": {
    "kodomo_iryo": {
     "status": "found",
@@ -4237,8 +4237,8 @@ window.MACHIKARUTE_DATA = [
      "note": "生活保護世帯・住民税非課税世帯は無料、課税世帯は1割負担。区民税所得割額46万円以上の方が世帯にいる場合は対象外"
     },
     "source": {
-     "url": "https://www.city.itabashi.tokyo.jp/_res/projects/default_project/_page_/001/003/291/20260401nitijouseikatsuyougu.pdf",
-     "quote": "電気式たん吸引器　① 身体障がい者（児）、又は同程度（※）の身体障がい者（児）で必要と認められるもの ② 難病患者等で、呼吸器機能に障がいのある者　耐用年数５年　基準額５６，４００円／ネブライザー（吸入器）　５年　３６，０００円",
+     "url": "https://www.city.itabashi.tokyo.jp/_res/projects/default_project/_page_/001/015/695/5080930youguhisikyuu.pdf",
+     "quote": "電気式たん吸引器　①身体障がい者（児）、又は同程度（※）の身体障がい者（児）で必要と認められるもの ②難病患者等で、呼吸器機能に障がいのある者　耐用年数５年　基準額５６，４００円／ネブライザー（吸入器）　５年　３６，０００円（電気式たん吸引器との併用（両用器）の場合も可）",
      "page_title": "板橋区障がい者（児）日常生活用具費等支給要綱（別表1）日常生活用具給付対象種目"
     },
     "confidence": "high"
@@ -4251,7 +4251,7 @@ window.MACHIKARUTE_DATA = [
      "taisho": "人工呼吸器の装着が必要な、①呼吸器（1・3級）・心臓（1・3級）等の障がい者（児）又は医師により同程度の障がいが認められたもの ②難病患者等（診断書の提出が必要）"
     },
     "source": {
-     "url": "https://www.city.itabashi.tokyo.jp/_res/projects/default_project/_page_/001/003/291/20260401nitijouseikatsuyougu.pdf",
+     "url": "https://www.city.itabashi.tokyo.jp/_res/projects/default_project/_page_/001/015/695/5080930youguhisikyuu.pdf",
      "quote": "動脈血中酸素飽和度測定器（パルスオキシメーター）　人工呼吸器の装着が必要な、①障がい者（児）、又は同程度（※）のもので必要と認められるもの ②難病患者等　呼吸状態を継続的にモニタリングすることが可能な機能を有し（中略）５年　１５７，５００円",
      "page_title": "板橋区障がい者（児）日常生活用具費等支給要綱（別表1）日常生活用具給付対象種目"
     },
@@ -5302,7 +5302,7 @@ window.MACHIKARUTE_DATA = [
   "id": "tokyo-musashino",
   "name": "武蔵野市",
   "pref": "東京都",
-  "collected_at": "2026-07-11",
+  "collected_at": "2026-12-23",
   "items": {
    "kodomo_iryo": {
     "status": "found",
@@ -5340,33 +5340,34 @@ window.MACHIKARUTE_DATA = [
    },
    "kyuin_ki": {
     "status": "found",
-    "summary": "電気式たん吸引器・ネブライザーは日常生活用具の給付対象です（品目としての基準額はWeb上で非公表・未確認）。自己負担は費用の1割（非課税世帯等は無料）。",
+    "summary": "電気式たん吸引器・ネブライザーは日常生活用具の給付対象です（上限基準額は電気式たん吸引器56,400円、ネブライザー36,000円）。自己負担は費用の1割（非課税世帯等は無料）。",
     "details": {
-     "kijun_gaku": null,
+     "kijun_gaku": 56400,
+     "kijun_gaku_nebulizer": 36000,
      "taisho": "呼吸器機能障害1〜3級の身体障害者またはこれと同程度と市長が認める方（呼吸器機能障害以外の方は医師の使用承認が必要）、難病患者のうち呼吸器機能に障害があり医師が必要と認めた方"
     },
     "source": {
-     "url": "https://www.city.musashino.lg.jp/_res/projects/default_project/_page_/001/006/489/nichijoseikatsuyogu.pdf",
-     "quote": "電気式たん吸引器 ネブライザー（吸入器）の項に定める対象者と同じ。／ネブライザー（吸入器） １．身体障害者で、呼吸器機能障害（加齢による疾病を除く。）の障害の程度が１級から３級までであるもの又はこれと同じ程度の障害を有すると市長が認めるもの…２．難病患者のうち呼吸器機能に障害のある者で、医師により当該用具を使用する必要があると認められたもの",
-     "page_title": "対象種目一覧（日常生活用具）"
+     "url": "https://www.city.musashino.lg.jp/_res/projects/default_project/_page_/001/006/489/30001.pdf",
+     "quote": "ネブライザー（吸入器） １．身体障害者で、呼吸器機能障害（加齢による疾病を除く。）の障害の程度が１級から３級までであるもの又はこれと同じ程度の障害を有すると市長が認めるもの（呼吸器機能障害を有する者以外の者にあっては、医師によりネブライザー（吸入器）の使用を認められた者に限る。） ２．難病患者のうち、呼吸器機能に障害のある者で、医師により当該用具を使用する必要があると認められたもの 上限基準額３６，０００円／電気式たん吸引器 ネブライザー（吸入器）の項に定める対象者と同じ。 上限基準額５６，４００円",
+     "page_title": "対象種目一覧（日常生活用具）武蔵野市規則別表第2"
     },
-    "note": "品目ごとの基準額は市の公開資料（対象種目一覧・障害者福祉のしおり令和7年版）に記載なし。基準額は例規類集（紙のみ配架）記載とみられ未確認。自己負担の根拠（https://www.city.musashino.lg.jp/kenko_fukushi/shogaisha_fukushi/shien_josei/seikatsu_yogu_kyufu_taiyo/1006489.html ）：「生活保護受給世帯 無料／市民税所得割非課税世帯 無料／最多納税者の市民税所得割額が46万円未満の世帯 費用の10パーセント／46万円以上の世帯 制度の対象外」",
-    "confidence": "medium"
+    "note": "基準額は規則別表第2の「上限基準額」の列の金額（2026-12-23に現行の給付ページからリンクされる別表で確認）。自己負担の根拠（https://www.city.musashino.lg.jp/kenko_fukushi/shogaisha_fukushi/shien_josei/seikatsu_yogu_kyufu_taiyo/1006489.html ）：「生活保護受給世帯 無料／市民税所得割非課税世帯 無料／最多納税者の市民税所得割額が46万円未満の世帯 費用の10パーセント／46万円以上の世帯 制度の対象外」",
+    "confidence": "high"
    },
    "pulse_oximeter": {
     "status": "found",
-    "summary": "パルスオキシメーターは、人工呼吸器の装着が必要な難病患者等を対象に給付されます（基準額はWeb上で非公表・未確認）。",
+    "summary": "パルスオキシメーターは、人工呼吸器の装着が必要な難病患者等を対象に給付されます（上限基準額50,000円）。",
     "details": {
-     "kijun_gaku": null,
+     "kijun_gaku": 50000,
      "taisho": "難病患者のうち人工呼吸器の装着が必要な者であって、医師により当該用具を使用する必要があると認められたもの"
     },
     "source": {
-     "url": "https://www.city.musashino.lg.jp/_res/projects/default_project/_page_/001/006/489/nichijoseikatsuyogu.pdf",
-     "quote": "パルスオキシメーター 難病患者のうち人工呼吸器の装着が必要な者であって、医師により当該用具を使用する必要があると認められたもの",
-     "page_title": "対象種目一覧（日常生活用具）"
+     "url": "https://www.city.musashino.lg.jp/_res/projects/default_project/_page_/001/006/489/30001.pdf",
+     "quote": "パルスオキシメーター 難病患者のうち人工呼吸器の装着が必要な者であって、医師により当該用具を使用する必要があると認められたもの 上限基準額５０，０００円",
+     "page_title": "対象種目一覧（日常生活用具）武蔵野市規則別表第2"
     },
-    "note": "対象者の書きぶりが「難病患者のうち」となっており、身体障害者手帳所持者向けの記載がない点は近隣3市と異なる（要検証）。基準額は非公表のため未記入。",
-    "confidence": "medium"
+    "note": "対象者の書きぶりが「難病患者のうち」となっており、身体障害者手帳所持者向けの記載がない点は近隣3市と異なる（要検証）。基準額50,000円は武蔵野市の上限基準額（規則別表第2の「上限基準額」の列。2026-12-23確認）で、他自治体（例：板橋区）の157,500円とは異なる。",
+    "confidence": "high"
    },
    "hijo_dengen": {
     "status": "unconfirmed",
@@ -6693,7 +6694,7 @@ window.MACHIKARUTE_DATA = [
   "id": "tokyo-sumida",
   "name": "墨田区",
   "pref": "東京都",
-  "collected_at": "2026-07-11",
+  "collected_at": "2026-12-23",
   "items": {
    "kodomo_iryo": {
     "status": "found",
@@ -6736,27 +6737,27 @@ window.MACHIKARUTE_DATA = [
      "taisho": "呼吸器機能障害3級以上または同程度の身体障害者（児）で必要と認められる方、難病患者等で呼吸器機能に障害のある方"
     },
     "source": {
-     "url": "https://www.city.sumida.lg.jp/kenko_fukushi/syougai/kaiteki/nitizyouyougu.files/syunoku.docx",
-     "quote": "「たん吸引器　呼吸器機能障害3級以上または同程度の身体障害者（児）で必要と認められる方」「難病患者等　呼吸器機能に障害のある方」。給付ページ本文「原則1割の自己負担があります。世帯の中に区市町村民税所得割額が46万円以上の方がいる場合は給付対象外です。」",
-     "page_title": "日常生活用具 種目一覧（墨田区）"
+     "url": "https://www.city.sumida.lg.jp/kenko_fukushi/syougai/kaiteki/nitizyouyougu.html",
+     "quote": "「たん吸引器・ネブライザー（吸入器）　呼吸器機能障害3級以上又は同程度の身体障害　医師の診断書又は意見書が必要」「難病患者等　呼吸器機能に障害のある方」。給付ページ本文「原則1割の自己負担があります。世帯の中に区市町村民税所得割額が46万円以上の方がいる場合は給付対象外です。」",
+     "page_title": "日常生活用具の給付　墨田区公式ホームページ"
     },
     "confidence": "medium",
-    "note": "種目一覧（Word）に基準額の記載なし。給付本体ページは https://www.city.sumida.lg.jp/kenko_fukushi/syougai/kaiteki/nitizyouyougu.html 。世帯に区市町村民税所得割46万円以上の人がいると給付対象外（所得制限あり）。"
+    "note": "現行の給付ページ（HTML種目一覧、2026年7月15日更新）にも基準額の記載なし。世帯に区市町村民税所得割46万円以上の人がいると給付対象外（所得制限あり）。"
    },
    "pulse_oximeter": {
     "status": "found",
-    "summary": "パルスオキシメーターは呼吸機能障害3級以上等の学齢児以上、または人工呼吸器装着が必要な難病患者等に給付。基準額の金額は公開資料に記載がありません。",
+    "summary": "パルスオキシメーターは呼吸機能障害3級以上等、または人工呼吸器装着が必要な難病患者等に給付（身体障害者手帳ルートの「学齢児以上」は旧種目一覧の記載で、現行の給付ページでは確認できていない）。基準額の金額は公開資料に記載がありません。",
     "details": {
      "kijun_gaku": null,
-     "taisho": "呼吸機能障害3級以上または同程度の身体障害者（児）で必要と認められる方（学齢児以上）、難病患者等で人工呼吸器の装着が必要な方"
+     "taisho": "呼吸機能障害3級以上または同程度の身体障害者（児）で必要と認められる方（学齢児以上。旧種目一覧の記載で、現行の給付ページでは確認できていない）、難病患者等で人工呼吸器の装着が必要な方"
     },
     "source": {
-     "url": "https://www.city.sumida.lg.jp/kenko_fukushi/syougai/kaiteki/nitizyouyougu.files/syunoku.docx",
-     "quote": "「血中酸素飽和度測定器（パルスオキシメーター）　呼吸機能障害3 級以上または同程度の身体障害者（児）で必要と認められる方　学齢児以上」「難病患者等　人工呼吸器の装着が必要な方」",
-     "page_title": "日常生活用具 種目一覧（墨田区）"
+     "url": "https://www.city.sumida.lg.jp/kenko_fukushi/syougai/kaiteki/nitizyouyougu.html",
+     "quote": "「血中酸素飽和度測定器（パルスオキシメーター）　呼吸器機能障害3級以上又は同程度の身体障害　医師の診断書又は意見書が必要」「難病患者等　人工呼吸器の装着が必要な方」",
+     "page_title": "日常生活用具の給付　墨田区公式ホームページ"
     },
     "confidence": "medium",
-    "note": "身体障害者手帳ルートには「学齢児以上」の年齢要件がある（未就学の医療的ケア児は難病患者等ルートでの該当可否を要確認）。基準額の記載なし。"
+    "note": "旧種目一覧には、身体障害者手帳ルートに「学齢児以上」の年齢要件の記載があった（現行の給付ページの表では年齢欄の明記を確認できていないため要確認）。基準額は現行の給付ページにも記載なし。"
    },
    "hijo_dengen": {
     "status": "found",
@@ -6767,12 +6768,12 @@ window.MACHIKARUTE_DATA = [
      "taisho": "人工呼吸器使用者のうち、墨田区災害時個別支援計画が策定されている者（児）。自家発電機または蓄電池のいずれか1種目に限る"
     },
     "source": {
-     "url": "https://www.city.sumida.lg.jp/kenko_fukushi/syougai/kaiteki/nitizyouyougu.files/syunoku.docx",
-     "quote": "「自家発電機　人工呼吸器使用者のうち、墨田区災害時個別支援計画が策定されている者（児）　給付は自家発電機または蓄電池のいずれか１種目に限る」「蓄電池　（同上）」",
-     "page_title": "日常生活用具 種目一覧（墨田区）"
+     "url": "https://www.city.sumida.lg.jp/kenko_fukushi/syougai/kaiteki/nitizyouyougu.html",
+     "quote": "「自家発電機　人工呼吸器使用者のうち、墨田区災害時個別支援計画が策定されている方　給付は自家発電機又は蓄電池のいずれか1種目のみ」「蓄電池　（同上）」",
+     "page_title": "日常生活用具の給付　墨田区公式ホームページ"
     },
     "confidence": "medium",
-    "note": "基準額は公開資料に記載なし。障害者福祉課障害者相談係 03-5608-6165 に要確認。"
+    "note": "基準額は現行の給付ページ（2026年7月15日更新）にも記載なし。障害者福祉課障害者相談係 03-5608-6165 に要確認。"
    },
    "dokuji_teate": {
     "status": "found",
