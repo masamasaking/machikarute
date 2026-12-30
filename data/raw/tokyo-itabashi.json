@@ -2,7 +2,7 @@
   "id": "tokyo-itabashi",
   "name": "板橋区",
   "pref": "東京都",
-  "collected_at": "2026-07-11",
+  "collected_at": "2026-12-23",
   "items": {
     "kodomo_iryo": {
       "status": "found",
@@ -46,8 +46,8 @@
         "note": "生活保護世帯・住民税非課税世帯は無料、課税世帯は1割負担。区民税所得割額46万円以上の方が世帯にいる場合は対象外"
       },
       "source": {
-        "url": "https://www.city.itabashi.tokyo.jp/_res/projects/default_project/_page_/001/003/291/20260401nitijouseikatsuyougu.pdf",
-        "quote": "電気式たん吸引器　① 身体障がい者（児）、又は同程度（※）の身体障がい者（児）で必要と認められるもの ② 難病患者等で、呼吸器機能に障がいのある者　耐用年数５年　基準額５６，４００円／ネブライザー（吸入器）　５年　３６，０００円",
+        "url": "https://www.city.itabashi.tokyo.jp/_res/projects/default_project/_page_/001/015/695/5080930youguhisikyuu.pdf",
+        "quote": "電気式たん吸引器　①身体障がい者（児）、又は同程度（※）の身体障がい者（児）で必要と認められるもの ②難病患者等で、呼吸器機能に障がいのある者　耐用年数５年　基準額５６，４００円／ネブライザー（吸入器）　５年　３６，０００円（電気式たん吸引器との併用（両用器）の場合も可）",
         "page_title": "板橋区障がい者（児）日常生活用具費等支給要綱（別表1）日常生活用具給付対象種目"
       },
       "confidence": "high"
@@ -60,7 +60,7 @@
         "taisho": "人工呼吸器の装着が必要な、①呼吸器（1・3級）・心臓（1・3級）等の障がい者（児）又は医師により同程度の障がいが認められたもの ②難病患者等（診断書の提出が必要）"
       },
       "source": {
-        "url": "https://www.city.itabashi.tokyo.jp/_res/projects/default_project/_page_/001/003/291/20260401nitijouseikatsuyougu.pdf",
+        "url": "https://www.city.itabashi.tokyo.jp/_res/projects/default_project/_page_/001/015/695/5080930youguhisikyuu.pdf",
         "quote": "動脈血中酸素飽和度測定器（パルスオキシメーター）　人工呼吸器の装着が必要な、①障がい者（児）、又は同程度（※）のもので必要と認められるもの ②難病患者等　呼吸状態を継続的にモニタリングすることが可能な機能を有し（中略）５年　１５７，５００円",
         "page_title": "板橋区障がい者（児）日常生活用具費等支給要綱（別表1）日常生活用具給付対象種目"
       },

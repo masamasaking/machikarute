@@ -2,7 +2,7 @@
   "id": "tokyo-sumida",
   "name": "墨田区",
   "pref": "東京都",
-  "collected_at": "2026-07-11",
+  "collected_at": "2026-12-23",
   "items": {
     "kodomo_iryo": {
       "status": "found",
@@ -45,27 +45,27 @@
         "taisho": "呼吸器機能障害3級以上または同程度の身体障害者（児）で必要と認められる方、難病患者等で呼吸器機能に障害のある方"
       },
       "source": {
-        "url": "https://www.city.sumida.lg.jp/kenko_fukushi/syougai/kaiteki/nitizyouyougu.files/syunoku.docx",
-        "quote": "「たん吸引器　呼吸器機能障害3級以上または同程度の身体障害者（児）で必要と認められる方」「難病患者等　呼吸器機能に障害のある方」。給付ページ本文「原則1割の自己負担があります。世帯の中に区市町村民税所得割額が46万円以上の方がいる場合は給付対象外です。」",
-        "page_title": "日常生活用具 種目一覧（墨田区）"
+        "url": "https://www.city.sumida.lg.jp/kenko_fukushi/syougai/kaiteki/nitizyouyougu.html",
+        "quote": "「たん吸引器・ネブライザー（吸入器）　呼吸器機能障害3級以上又は同程度の身体障害　医師の診断書又は意見書が必要」「難病患者等　呼吸器機能に障害のある方」。給付ページ本文「原則1割の自己負担があります。世帯の中に区市町村民税所得割額が46万円以上の方がいる場合は給付対象外です。」",
+        "page_title": "日常生活用具の給付　墨田区公式ホームページ"
       },
       "confidence": "medium",
-      "note": "種目一覧（Word）に基準額の記載なし。給付本体ページは https://www.city.sumida.lg.jp/kenko_fukushi/syougai/kaiteki/nitizyouyougu.html 。世帯に区市町村民税所得割46万円以上の人がいると給付対象外（所得制限あり）。"
+      "note": "現行の給付ページ（HTML種目一覧、2026年7月15日更新）にも基準額の記載なし。世帯に区市町村民税所得割46万円以上の人がいると給付対象外（所得制限あり）。"
     },
     "pulse_oximeter": {
       "status": "found",
-      "summary": "パルスオキシメーターは呼吸機能障害3級以上等の学齢児以上、または人工呼吸器装着が必要な難病患者等に給付。基準額の金額は公開資料に記載がありません。",
+      "summary": "パルスオキシメーターは呼吸機能障害3級以上等、または人工呼吸器装着が必要な難病患者等に給付（身体障害者手帳ルートの「学齢児以上」は旧種目一覧の記載で、現行の給付ページでは確認できていない）。基準額の金額は公開資料に記載がありません。",
       "details": {
         "kijun_gaku": null,
-        "taisho": "呼吸機能障害3級以上または同程度の身体障害者（児）で必要と認められる方（学齢児以上）、難病患者等で人工呼吸器の装着が必要な方"
+        "taisho": "呼吸機能障害3級以上または同程度の身体障害者（児）で必要と認められる方（学齢児以上。旧種目一覧の記載で、現行の給付ページでは確認できていない）、難病患者等で人工呼吸器の装着が必要な方"
       },
       "source": {
-        "url": "https://www.city.sumida.lg.jp/kenko_fukushi/syougai/kaiteki/nitizyouyougu.files/syunoku.docx",
-        "quote": "「血中酸素飽和度測定器（パルスオキシメーター）　呼吸機能障害3 級以上または同程度の身体障害者（児）で必要と認められる方　学齢児以上」「難病患者等　人工呼吸器の装着が必要な方」",
-        "page_title": "日常生活用具 種目一覧（墨田区）"
+        "url": "https://www.city.sumida.lg.jp/kenko_fukushi/syougai/kaiteki/nitizyouyougu.html",
+        "quote": "「血中酸素飽和度測定器（パルスオキシメーター）　呼吸器機能障害3級以上又は同程度の身体障害　医師の診断書又は意見書が必要」「難病患者等　人工呼吸器の装着が必要な方」",
+        "page_title": "日常生活用具の給付　墨田区公式ホームページ"
       },
       "confidence": "medium",
-      "note": "身体障害者手帳ルートには「学齢児以上」の年齢要件がある（未就学の医療的ケア児は難病患者等ルートでの該当可否を要確認）。基準額の記載なし。"
+      "note": "旧種目一覧には、身体障害者手帳ルートに「学齢児以上」の年齢要件の記載があった（現行の給付ページの表では年齢欄の明記を確認できていないため要確認）。基準額は現行の給付ページにも記載なし。"
     },
     "hijo_dengen": {
       "status": "found",
@@ -76,12 +76,12 @@
         "taisho": "人工呼吸器使用者のうち、墨田区災害時個別支援計画が策定されている者（児）。自家発電機または蓄電池のいずれか1種目に限る"
       },
       "source": {
-        "url": "https://www.city.sumida.lg.jp/kenko_fukushi/syougai/kaiteki/nitizyouyougu.files/syunoku.docx",
-        "quote": "「自家発電機　人工呼吸器使用者のうち、墨田区災害時個別支援計画が策定されている者（児）　給付は自家発電機または蓄電池のいずれか１種目に限る」「蓄電池　（同上）」",
-        "page_title": "日常生活用具 種目一覧（墨田区）"
+        "url": "https://www.city.sumida.lg.jp/kenko_fukushi/syougai/kaiteki/nitizyouyougu.html",
+        "quote": "「自家発電機　人工呼吸器使用者のうち、墨田区災害時個別支援計画が策定されている方　給付は自家発電機又は蓄電池のいずれか1種目のみ」「蓄電池　（同上）」",
+        "page_title": "日常生活用具の給付　墨田区公式ホームページ"
       },
       "confidence": "medium",
-      "note": "基準額は公開資料に記載なし。障害者福祉課障害者相談係 03-5608-6165 に要確認。"
+      "note": "基準額は現行の給付ページ（2026年7月15日更新）にも記載なし。障害者福祉課障害者相談係 03-5608-6165 に要確認。"
     },
     "dokuji_teate": {
       "status": "found",
