@@ -2,7 +2,7 @@
   "id": "tokyo-ota",
   "name": "大田区",
   "pref": "東京都",
-  "collected_at": "2026-07-11",
+  "collected_at": "2026-11-11",
   "items": {
     "kodomo_iryo": {
       "status": "found",
@@ -45,9 +45,9 @@
         "taisho": "電気式たん吸引器：(1)呼吸器機能障がい者 (2)音声・言語もしくはそしゃく機能又は肢体不自由に係る障がいがおおむね3級以上で常態として吸引が必要と認められる方（医師の意見書必要）(3)難病等患者で呼吸機能に障がいがあり医師の意見書から必要と認められる方。ネブライザー（吸入器）も同様の枠組みで対象。耐用年数5年"
       },
       "source": {
-        "url": "https://www.city.ota.tokyo.jp/seikatsu/fukushi/shougai/aramashi.files/2025_shougai_aramashi_09_seikatsu.pdf",
+        "url": "https://www.city.ota.tokyo.jp/seikatsu/fukushi/shougai/aramashi.files/2026_shougai_aramashi_zentai.pdf",
         "quote": "電気式たん吸引器 ①呼吸器機能障がい者 ②音声・言語もしくはそしゃく機能又は肢体不自由に係る障がいがおおむね３級以上で、いずれも常態として吸引が必要と認められる方（医師の意見書が必要）③難病等患者で、呼吸機能に障がいのあるもので、医師の意見書から必要と認められる方（5年）／用具の基準額については、窓口に相談してください。所得に応じた負担上限月額があります。ただし、１割負担のほうが低い場合には１割負担の額となります。",
-        "page_title": "大田区 令和7年度 障がい者福祉のあらまし 第5章 生活のお手伝い（日常生活用具の給付）"
+        "page_title": "大田区 2026年度（令和8年度）障がい者福祉のあらまし（全体版）第5章 生活のお手伝い（日常生活用具の給付）"
       },
       "note": "大田区は品目ごとの基準額を公開資料（Webページ・あらましPDFとも）に掲載しておらず「窓口に相談」と明記。基準額の数値は公式情報から確認できないため未記載。所得要件：本人又は配偶者に区市町村民税所得割が年額46万円以上の方がいる場合は対象外（18歳未満の場合は除く）。Web版一覧: https://www.city.ota.tokyo.jp/seikatsu/fukushi/shougai/seikatsushien/otetsudai/otetsudai/nitijo.html",
       "confidence": "medium"
@@ -60,9 +60,9 @@
         "taisho": "(1)呼吸器機能障がい者 (2)心臓機能障がいの程度が3級以上若しくは同程度の障がいを有する者であって必要と認められる方（医師の意見書必要）(3)難病等患者で人工呼吸器の装着が必要なもので医師の意見書から必要と認められる方。耐用年数5年"
       },
       "source": {
-        "url": "https://www.city.ota.tokyo.jp/seikatsu/fukushi/shougai/aramashi.files/2025_shougai_aramashi_09_seikatsu.pdf",
+        "url": "https://www.city.ota.tokyo.jp/seikatsu/fukushi/shougai/aramashi.files/2026_shougai_aramashi_zentai.pdf",
         "quote": "動脈血中酸素飽和測定器（パルスオキシメーター） ①呼吸器機能障がい者 ②心臓機能障がいの程度が 3 級以上若しくは同程度の障がいを有する者であって、必要と認められる方（医師の意見書が必要）③難病等患者で、人工呼吸器の装着が必要なもので、医師の意見書から必要と認められる方 障がい者等が容易に使用できるもの（５年）",
-        "page_title": "大田区 令和7年度 障がい者福祉のあらまし 第5章 生活のお手伝い（日常生活用具の給付）"
+        "page_title": "大田区 2026年度（令和8年度）障がい者福祉のあらまし（全体版）第5章 生活のお手伝い（日常生活用具の給付）"
       },
       "note": "基準額は公開資料に記載なし（窓口相談制）。数値は公式情報から確認できないため未記載。",
       "confidence": "medium"
@@ -76,9 +76,9 @@
         "taisho": "(1)身体障害者（児）または難病等患者で、大田区在宅人工呼吸器使用者の災害時個別支援計画を作成する者又は作成済みの者 (2)身体障害者手帳3級以上で医師の診断により人工呼吸器を常時使用する必要があると認められる方（医師の意見書必要）(3)難病等患者で医師の診断により人工呼吸器を常時使用する必要があると認められる方（同）。耐用年数5年"
       },
       "source": {
-        "url": "https://www.city.ota.tokyo.jp/seikatsu/fukushi/shougai/aramashi.files/2025_shougai_aramashi_09_seikatsu.pdf",
+        "url": "https://www.city.ota.tokyo.jp/seikatsu/fukushi/shougai/aramashi.files/2026_shougai_aramashi_zentai.pdf",
         "quote": "在宅人工呼吸器用蓄電池 ①身体障害者（児）または難病等患者で、大田区在宅人工呼吸器使用者の災害時個別支援計画を作成する者又は作成済みの者 ②身体障害者手帳の程度が3級以上のもので、医師の診断により人工呼吸器を常時使用する必要があると認められる方（医師の意見書が必要）③難病等患者で、医師の診断により人工呼吸器を常時使用する必要があると認められる方（医師の意見書が必要） 運搬可能で障害者等又は介護者が容易に使用できるもの（5年）",
-        "page_title": "大田区 令和7年度 障がい者福祉のあらまし 第5章 生活のお手伝い（日常生活用具の給付）"
+        "page_title": "大田区 2026年度（令和8年度）障がい者福祉のあらまし（全体版）第5章 生活のお手伝い（日常生活用具の給付）"
       },
       "note": "区Webページの品目一覧にも「（31）在宅人工呼吸器用蓄電池（令和6年4月新規追加）」と記載（https://www.city.ota.tokyo.jp/seikatsu/fukushi/shougai/seikatsushien/otetsudai/otetsudai/nitijo.html）。発電機（自家発電装置）の給付は公開資料で確認できず、蓄電池のみ。基準額は非公開（窓口相談制）のため未記載。",
       "confidence": "medium"
@@ -99,9 +99,9 @@
         "taisho": "0歳以上65歳未満。身体障害者手帳1〜3級、愛の手帳1〜4度、精神障害者保健福祉手帳1級、脳性まひ・進行性筋萎縮症、特殊疾病（難病医療費助成を受けている方等）。20歳未満は本人及び生計維持者の所得制限あり"
       },
       "source": {
-        "url": "https://www.city.ota.tokyo.jp/seikatsu/fukushi/shougai/aramashi.files/2025_shougai_aramashi_06_techou.pdf",
+        "url": "https://www.city.ota.tokyo.jp/seikatsu/fukushi/shougai/aramashi.files/2026_shougai_aramashi_zentai.pdf",
         "quote": "大田区心身障害者福祉手当（区制度）■対象・手当額及び支給制限 ・身体障害者手帳１～２級 ・愛の手帳１～３度 ・脳性まひ・進行性筋萎縮症（進行性筋ジストロフィー） 20 歳以上 17,500 円 20 歳未満 4,500 円 ・特殊疾病（難病医療費助成を受けている方等） 20 歳以上 12,000 円 20 歳未満 4,500 円 ・精神障害者保健福祉手帳１級 ・身体障害者手帳３級 ・愛の手帳４度 ０歳～ 4,500 円 20 歳未満の方 受給者本人及びその障がい者の生計を主として維持する方の所得が所得基準額を超えた場合は対象外",
-        "page_title": "大田区 令和7年度 障がい者福祉のあらまし 第2章 手帳・手当"
+        "page_title": "大田区 2026年度（令和8年度）障がい者福祉のあらまし（全体版）第2章 手帳・手当"
       },
       "note": "getsu_gaku には医療的ケア児想定（20歳未満）の4,500円を採用。区Webページ: https://www.city.ota.tokyo.jp/seikatsu/fukushi/shougai/teate_nenkin/ootaku.html（支給は毎年4月・8月・12月）。このほか都制度の東京都重度心身障害者手当が別途あるが、区独自ではないため本項目には含めない。",
       "confidence": "high"
